@@ -1,0 +1,44 @@
+{
+  "analysis_review": {
+    "decision": "approved",
+    "note": "auto-approved (--auto flag; see README for what a real reviewer would check)",
+    "reviewed_at": "2026-08-17T04:24:49.698485+00:00"
+  },
+  "section_reviews": {
+    "reporting_period": {
+      "decision": "approved",
+      "note": "auto-approved (--auto flag; see README for what a real reviewer would check)",
+      "reviewed_at": "2026-08-17T04:24:56.530578+00:00"
+    },
+    "narrative_summary": {
+      "decision": "approved",
+      "note": "auto-approved (--auto flag; see README for what a real reviewer would check)",
+      "reviewed_at": "2026-08-17T04:24:56.540124+00:00"
+    },
+    "summary_analysis_of_cases": {
+      "decision": "approved",
+      "note": "auto-approved (--auto flag; see README for what a real reviewer would check)",
+      "reviewed_at": "2026-08-17T04:24:56.549694+00:00"
+    },
+    "reaction_analysis": {
+      "decision": "approved",
+      "note": "auto-approved (--auto flag; see README for what a real reviewer would check)",
+      "reviewed_at": "2026-08-17T04:24:56.561311+00:00"
+    },
+    "serious_cases_alerts": {
+      "decision": "approved",
+      "note": "auto-approved (--auto flag; see README for what a real reviewer would check)",
+      "reviewed_at": "2026-08-17T04:24:56.572360+00:00"
+    },
+    "trends": {
+      "decision": "approved",
+      "note": "auto-approved (--auto flag; see README for what a real reviewer would check)",
+      "reviewed_at": "2026-08-17T04:24:56.580382+00:00"
+    },
+    "history_of_actions": {
+      "decision": "approved",
+      "note": "auto-approved (--auto flag; see README for what a real reviewer would check)",
+      "reviewed_at": "2026-08-17T04:24:56.590023+00:00"
+    }
+  }
+}

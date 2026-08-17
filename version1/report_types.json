@@ -1,0 +1,27 @@
+{
+  "PADER": {
+    "description": "US 21 CFR 314.80(c)(2) periodic report — the Version 0 implementation.",
+    "sections": [
+      {"key": "reporting_period",           "analyses_required": ["case_volume"]},
+      {"key": "narrative_summary",          "analyses_required": ["case_volume", "reaction_analysis", "demographics"]},
+      {"key": "summary_analysis_of_cases",  "analyses_required": ["case_volume", "demographics", "reporter_and_duplicate_info"]},
+      {"key": "reaction_analysis",          "analyses_required": ["reaction_analysis", "outcomes"]},
+      {"key": "serious_cases_alerts",       "analyses_required": ["fifteen_day_alerts", "serious_case_breakdown"]},
+      {"key": "trends",                     "analyses_required": ["trends_over_time"]},
+      {"key": "history_of_actions",         "analyses_required": ["actions_data"]},
+      {"key": "case_index",                 "analyses_required": ["case_index"]}
+    ]
+  },
+  "PSUR_LITE": {
+    "description": "Illustrative EU-style Periodic Safety Update Report skeleton — NOT a real PSUR implementation, included only to demonstrate that a second report type reuses the same analysis functions and differs only in section selection/ordering/instructions, expressed as config rather than new code.",
+    "sections": [
+      {"key": "reporting_period",           "analyses_required": ["case_volume"]},
+      {"key": "summary_analysis_of_cases",  "analyses_required": ["case_volume", "demographics", "reporter_and_duplicate_info"]},
+      {"key": "reaction_analysis",          "analyses_required": ["reaction_analysis", "outcomes"]},
+      {"key": "trends",                     "analyses_required": ["trends_over_time"]},
+      {"key": "serious_cases_alerts",       "analyses_required": ["fifteen_day_alerts", "serious_case_breakdown"]},
+      {"key": "history_of_actions",         "analyses_required": ["actions_data"]}
+    ],
+    "notes": "Drops 'narrative_summary' as a distinct section (PSUR benefit-risk framing needs different source data — e.g. exposure denominators — not present here) and omits 'case_index' as its own numbered section (EU PSUR references it as an appendix, same underlying data)."
+  }
+}

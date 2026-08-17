@@ -1,0 +1,6 @@
+{
+  "model_used": "llama-3.3-70b-versatile",
+  "generation_sources": [
+    "llm_groq"
+  ]
+}

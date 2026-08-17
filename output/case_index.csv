@@ -1,0 +1,1025 @@
+case_id,reaction,seriousness,receivedate,country,outcome
+24780403,Rectal haemorrhage; Deficiency anaemia,serious,2024-12-27,italy,unknown; unknown
+24780599,Coma,serious,2024-12-27,france,recovered/resolved
+24780680,Acute kidney injury,serious,2024-12-27,france,recovered/resolved
+24784771,Muscle spasms,serious,2024-12-28,united kingdom,recovered/resolved
+24784845,Chest pain; Anxiety; Panic attack,serious,2024-12-28,united kingdom,not recovered/not resolved/ongoing; recovering/resolving; recovering/resolving
+24784920,Genital burning sensation,serious,2024-12-28,united kingdom,not recovered/not resolved/ongoing
+24784985,Pemphigoid,serious,2024-12-28,united kingdom,unknown
+24784989,Drug interaction; Hypersensitivity,serious,2024-12-28,united kingdom,unknown; unknown
+24787006,Bradycardia; Medication error,serious,2024-12-30,united kingdom,not recovered/not resolved/ongoing; unknown
+24787240,Muscle twitching; Muscle spasms,serious,2024-12-30,united kingdom,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+24787307,Cardiac arrest,serious,2024-12-30,united kingdom,recovering/resolving
+24787627,Hypoglycaemia; Acidosis,serious,2024-12-30,italy,recovering/resolving; recovering/resolving
+24788122,Erectile dysfunction; Condition aggravated; Drug ineffective; Erectile dysfunction; Condition aggravated; Drug ineffective,serious,2024-12-30,italy,recovering/resolving; recovering/resolving; unknown; recovering/resolving; recovering/resolving; unknown
+24791327,Cardiac failure,serious,2024-12-31,france,not recovered/not resolved/ongoing
+24791598,Hepatic cytolysis,serious,2024-12-31,france,recovering/resolving
+24791831,Cardiogenic shock,serious,2024-12-31,united kingdom,unknown
+24792345,Atrioventricular block,serious,2024-12-31,united kingdom,unknown
+24792691,Pseudoporphyria,serious,2024-12-31,france,recovering/resolving
+24792889,Hyponatraemia; Hypervolaemia; Cardiac failure,serious,2024-12-31,spain,recovered/resolved; recovered/resolved; recovered/resolved
+24793431,Dyskinesia,serious,2024-12-31,france,not recovered/not resolved/ongoing
+24795574,Oxygen saturation decreased; Cardiac failure congestive; Dyspnoea,serious,2024-12-31,united kingdom,unknown; recovered/resolved with sequelae; recovered/resolved with sequelae
+24795755,Acute kidney injury,serious,2025-01-01,united kingdom,recovered/resolved
+24796067,Leg amputation,serious,2025-01-01,united kingdom,recovered/resolved
+24796224,Dyskinesia,serious,2025-01-01,france,not recovered/not resolved/ongoing
+24798336,Inappropriate antidiuretic hormone secretion; Hyponatraemia; Craniocerebral injury; Haemorrhage intracranial,serious,2025-01-02,spain,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+24802877,Acute kidney injury,serious,2025-01-03,france,recovered/resolved
+24803041,Hyponatraemia,serious,2025-01-03,spain,recovered/resolved
+24803117,Hepatic enzyme increased,serious,2025-01-03,united kingdom,unknown
+24803128,Haematemesis,serious,2025-01-03,spain,recovered/resolved
+24803463,Hepatic cytolysis,serious,2025-01-03,france,recovered/resolved with sequelae
+24806665,Foetal growth restriction; Medically induced preterm birth; Maternal exposure during pregnancy,serious,2025-01-04,france,not recovered/not resolved/ongoing; recovered/resolved; recovered/resolved
+24806776,Sinus bradycardia; Drug ineffective; Sinus bradycardia; Drug ineffective,serious,2025-01-04,poland,unknown; unknown; unknown; unknown
+24806812,Sudden onset of sleep; Sleep disorder; Somnolence; Disturbance in attention; General physical health deterioration; Gamma-glutamyltransferase increased,serious,2025-01-04,germany,unknown; unknown; unknown; unknown; unknown; unknown
+24806832,Cardio-respiratory arrest,serious,2025-01-04,portugal,recovered/resolved
+24807274,BRASH syndrome,serious,2025-01-05,portugal,recovered/resolved
+24809124,Cough; Chest discomfort; Dyspnoea,serious,2025-01-06,italy,recovered/resolved; recovered/resolved; recovered/resolved
+24812900,Dilated cardiomyopathy,serious,2025-01-07,france,not recovered/not resolved/ongoing
+24812977,Suicide attempt; Intentional overdose,serious,2025-01-07,germany,unknown; unknown
+24813208,Urostomy complication,serious,2025-01-07,germany,recovered/resolved
+24813219,Pancytopenia,serious,2025-01-07,france,fatal
+24813415,Cutaneous vasculitis; Vascular purpura,serious,2025-01-07,france,recovering/resolving; recovering/resolving
+24815412,Bradycardia foetal; Neonatal respiratory distress; Microencephaly; Neonatal behavioural syndrome; Maternal exposure during pregnancy; Foetal growth restriction,serious,2025-01-07,france,recovered/resolved; recovered/resolved; not recovered/not resolved/ongoing; recovered/resolved; not recovered/not resolved/ongoing; recovered/resolved
+24816890,Hepatic cytolysis,serious,2025-01-07,france,recovering/resolving
+24822547,Symptom masked,serious,2025-01-09,united kingdom,unknown
+24823024,Gastric ulcer,serious,2025-01-09,germany,recovered/resolved
+24828530,Altered state of consciousness; Cognitive disorder; Asthenia; Salivary hypersecretion; Overdose,serious,2025-01-10,france,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+24828871,Syncope; Hyponatraemia; Asthenia; Dizziness; Fall,serious,2025-01-10,spain,unknown; unknown; unknown; unknown; unknown
+24833163,Hypoglycaemia,serious,2025-01-11,france,recovered/resolved
+24833191,Mobility decreased; Hypertonia; Parkinsonism; Cognitive disorder; Hyperreflexia; Reduced facial expression; Tardive dyskinesia; Tremor; Fall; Reflexes abnormal,serious,2025-01-11,united kingdom,recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving
+24833204,Chest pain; Dizziness; Blood pressure systolic decreased; Right ventricular failure; Pleural effusion; Pulmonary congestion; Pneumonia; Pericardial effusion; Renal injury; Cardiorenal syndrome; Lymphadenopathy mediastinal; Pain; Arthralgia; Cystitis escherichia,serious,2025-01-11,germany,unknown; recovered/resolved; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown
+24833425,Pseudomonas infection; Septic shock; Respiratory failure; Pyrexia; Diarrhoea; Pseudomonas infection; Septic shock; Respiratory failure; Pyrexia; Diarrhoea,serious,2025-01-12,eu,fatal; fatal; fatal; unknown; unknown; fatal; fatal; fatal; fatal; fatal
+24834918,Cerebral haemorrhage; Cerebral haemorrhage; Cerebral haemorrhage,serious,2025-01-13,germany,unknown; unknown; unknown
+24835358,Cerebral haemorrhage; Cerebral haemorrhage,serious,2025-01-13,germany,unknown; unknown
+24843792,Cerebral haemorrhage,serious,2025-01-15,italy,fatal
+24847678,Confusional state; Fatigue,serious,2025-01-16,united kingdom,unknown; unknown
+24847955,Coma; Confusional state,serious,2025-01-16,france,recovered/resolved; recovered/resolved
+24853075,Muscular weakness; Muscle spasms; Paraesthesia; Muscle twitching; Restless legs syndrome,serious,2025-01-16,united kingdom,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; recovering/resolving
+24853349,Respiratory distress; Lactic acidosis; Atrioventricular block complete; Acute kidney injury; Drug interaction; Overdose,serious,2025-01-17,france,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+24855113,Acute kidney injury; Hyperkalaemia,serious,2025-01-17,france,recovering/resolving; recovered/resolved
+24858691,Joint swelling; Dizziness; Oedema peripheral,serious,2025-01-18,united kingdom,unknown; recovered/resolved; recovered/resolved
+24858708,Menstruation delayed; Intermenstrual bleeding; Menstruation irregular,serious,2025-01-18,united kingdom,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+24858723,Ischaemic stroke,serious,2025-01-18,france,recovered/resolved
+24858756,Acute kidney injury; Cardiac arrest; Hyperkalaemia; Lactic acidosis; Hypoxia; Hypotension; Altered state of consciousness; Agitation; Respiratory disorder; Pallor; Peripheral coldness; Renal impairment; Campylobacter gastroenteritis; Bradycardia; Dyskinesia; Muscular weakness,serious,2025-01-18,RO,unknown; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown; unknown; unknown; unknown; unknown
+24860343,Neuropathy peripheral,serious,2025-01-20,france,not recovered/not resolved/ongoing
+24860802,Purpura; Face oedema; Dermatitis exfoliative generalised,serious,2025-01-20,italy,recovered/resolved; recovered/resolved; recovered/resolved
+24860813,Drug ineffective; Drug ineffective,serious,2025-01-20,canada,unknown; unknown
+24861349,Cholestasis,serious,2025-01-20,france,not recovered/not resolved/ongoing
+24864994,Orthostatic hypotension,serious,2025-01-21,united kingdom,recovered/resolved
+24865163,Atrioventricular block complete,serious,2025-01-21,united kingdom,unknown
+24865641,Hypotension; Malaise; Fall,serious,2025-01-21,france,recovering/resolving; recovering/resolving; recovering/resolving
+24865801,Chronic obstructive pulmonary disease; Dyspnoea,serious,2025-01-21,united kingdom,unknown; recovered/resolved
+24866816,Pulmonary embolism,serious,2025-01-21,united kingdom,not recovered/not resolved/ongoing
+24871166,Hypocalcaemia,serious,2025-01-22,united kingdom,recovered/resolved
+24871216,Atrial fibrillation; Hypokalaemia,serious,2025-01-22,france,recovered/resolved; recovered/resolved
+24872990,Enterococcal infection; Neutropenia; Pancytopenia; Thrombocytopenia; Leukopenia; Anaemia; Normochromic normocytic anaemia; Escherichia infection; Pyrexia; Enterococcal infection; Neutropenia; Pancytopenia; Thrombocytopenia; Leukopenia; Anaemia; Normochromic normocytic anaemia; Escherichia infection; Pyrexia,serious,2025-01-22,eu,unknown; unknown; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown; unknown; recovered/resolved; unknown; unknown; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown; unknown; recovered/resolved
+24876245,Sleep paralysis; Skin irritation; Alopecia; Fatigue; Nightmare,serious,2025-01-23,united kingdom,recovered/resolved; recovering/resolving; recovering/resolving; recovering/resolving; recovered/resolved
+24887289,Hyperkalaemia,serious,2025-01-27,united kingdom,recovering/resolving
+24887406,Lung disorder; Thrombocytopenia; Pneumonitis; Bronchopulmonary aspergillosis,serious,2025-01-27,france,fatal; unknown; unknown; unknown
+24887784,Poisoning deliberate; Altered state of consciousness; Hypoxia; Hypothermia; Bradycardia,serious,2025-01-27,france,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+24888230,Hypotension,serious,2025-01-27,france,recovering/resolving
+24888268,Clostridium difficile colitis,serious,2025-01-27,france,recovered/resolved
+24888443,Hypoacusis; Ototoxicity,serious,2025-01-27,united kingdom,unknown; unknown
+24892198,Haematemesis; Gastric ischaemia; Intestinal ischaemia; Oesophageal stenosis,serious,2025-01-28,france,fatal; fatal; fatal; fatal
+24893439,Acute kidney injury,serious,2025-01-28,united kingdom,unknown
+24898140,Confusional state,serious,2025-01-29,united kingdom,not recovered/not resolved/ongoing
+24898322,Gouty arthritis; Medication error,serious,2025-01-29,united kingdom,not recovered/not resolved/ongoing; unknown
+24902753,Small for dates baby; Foetal exposure during pregnancy,serious,2025-01-30,germany,recovering/resolving; unknown
+24902758,Pharyngeal swelling; Anaphylactic reaction,serious,2025-01-30,united kingdom,fatal; not recovered/not resolved/ongoing
+24907505,Lactic acidosis; Acute kidney injury,serious,2025-01-31,france,fatal; fatal
+24907834,Urinary incontinence,serious,2025-01-31,united kingdom,recovered/resolved
+24908264,Acute kidney injury; Hyponatraemia; Atrioventricular block; Drug interaction,serious,2025-01-31,france,recovered/resolved; recovered/resolved; recovering/resolving; recovering/resolving
+24908454,Gastrointestinal ulcer haemorrhage; Pancreatitis acute; Hepatitis cholestatic; Congenital aplasia,serious,2025-01-31,france,recovered/resolved; recovering/resolving; recovering/resolving; recovered/resolved
+24908666,Melaena,serious,2025-01-31,italy,recovered/resolved
+24908919,Melaena; Rectal haemorrhage; Anaemia,serious,2025-01-31,italy,unknown; unknown; recovering/resolving
+24909030,Palpitations; Atrial fibrillation; Drug ineffective,serious,2025-01-31,italy,recovered/resolved; recovered/resolved; recovered/resolved
+24909055,Acute kidney injury,serious,2025-01-31,france,recovering/resolving
+24913162,Subarachnoid haemorrhage,serious,2025-02-01,france,recovered/resolved
+24913316,Cardiac failure; Acute kidney injury; Drug interaction,serious,2025-02-01,france,recovered/resolved; recovered/resolved; recovered/resolved
+24913394,Erythema; Swelling; Drug ineffective,serious,2025-02-01,spain,recovered/resolved; recovered/resolved; recovered/resolved
+24915088,Atrial fibrillation; Acute myocardial infarction; Cellulitis; COVID-19; Neutropenia; Urinary tract infection,serious,2025-02-03,spain,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+24915494,Sinus arrest,serious,2025-02-03,united kingdom,unknown
+24919026,Hallucination; Tongue erythema; Dysarthria; Disturbance in attention; Urinary tract infection; Swollen tongue; Disorientation; Cognitive disorder; Somnolence; Emotional disorder,serious,2025-02-04,spain,recovered/resolved; unknown; unknown; recovered/resolved; recovered/resolved; unknown; recovered/resolved; recovered/resolved; recovered/resolved; unknown
+24919227,Stevens-Johnson syndrome; Asthenia; Somnolence; Decreased appetite,serious,2025-02-04,france,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+24920583,Electrocardiogram QT prolonged,serious,2025-02-04,france,recovered/resolved
+24921420,Stevens-Johnson syndrome; Febrile bone marrow aplasia,serious,2025-02-04,france,fatal; fatal
+24921475,Autoimmune myositis,serious,2025-02-04,france,recovering/resolving
+24925730,Orthostatic hypotension,serious,2025-02-04,france,recovering/resolving
+24927026,Erythema; Swelling; Drug ineffective,serious,2025-02-05,spain,recovered/resolved; recovered/resolved; unknown
+24928144,Ankle fracture,serious,2025-02-05,united kingdom,recovering/resolving
+24935168,Acute kidney injury; Lactic acidosis; Anaemia,serious,2025-02-06,france,recovered/resolved with sequelae; recovered/resolved; recovered/resolved
+24935540,Blood glucose abnormal; Hyperglycaemia; Blood glucose abnormal; Hyperglycaemia; Arthralgia; Joint noise,serious,2025-02-06,united kingdom,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+24939529,Blood glucose decreased,serious,2025-02-06,united kingdom,recovered/resolved
+24939539,Acute kidney injury,serious,2025-02-06,france,recovered/resolved
+24940500,Femur fracture,serious,2025-02-07,united kingdom,recovering/resolving
+24940531,Delirium,serious,2025-02-07,canada,recovered/resolved
+24940601,Upper gastrointestinal haemorrhage; Gastrointestinal injury,serious,2025-02-07,canada,fatal; fatal
+24940932,Back pain; Cardiac disorder; Carditis; Dental restoration failure; Gastrooesophageal reflux disease,serious,2025-02-07,canada,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+24940938,Swelling face; Dizziness; Nausea,serious,2025-02-07,united kingdom,recovered/resolved; recovered/resolved; recovered/resolved
+24944728,Blindness transient; Epistaxis; Drug effective for unapproved indication; Off label use; Blindness transient; Epistaxis; Drug effective for unapproved indication; Off label use,serious,2025-02-08,canada,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+24946649,Kounis syndrome; Stress cardiomyopathy; Drug ineffective,serious,2025-02-10,italy,recovered/resolved; recovered/resolved; unknown
+24947625,Musculoskeletal stiffness; Decreased appetite; Gait disturbance,serious,2025-02-10,spain,recovered/resolved; recovered/resolved; recovered/resolved
+24952766,Alanine aminotransferase increased; Allergic sinusitis; Antinuclear antibody positive; Arthralgia; Arthritis; Arthropathy; Blood iron decreased; Blood uric acid increased; C-reactive protein increased; Condition aggravated; Cyst; Hepatic enzyme increased; Injection site pain; Injection site warmth; Joint effusion; Joint swelling; Nephrolithiasis; Oedema; Osteoarthritis; Pain; Pain in extremity; Psoriasis; Pyrexia; Rash; Renal disorder; Sepsis; Synovial disorder; Synovitis; Tendonitis; Urinary tract infection; Vitamin B12 decreased; Incorrect dose administered; Drug ineffective; Device issue; Wrong technique in device usage process,serious,2025-02-11,canada,unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown
+24952834,Foetal growth restriction; Normal newborn; Term birth; Maternal exposure during pregnancy,serious,2025-02-11,france,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+24953039,Wheezing,serious,2025-02-11,united kingdom,recovered/resolved
+24959215,Nephrolithiasis; Allergic sinusitis; Alanine aminotransferase increased; Antinuclear antibody positive; Arthralgia; Arthritis; Arthropathy; Blood iron decreased; Blood uric acid increased; C-reactive protein increased; Condition aggravated; Cyst; Hepatic enzyme increased; Injection site pain; Injection site warmth; Joint effusion; Joint swelling; Oedema; Osteoarthritis; Pain; Pain in extremity; Psoriasis; Pyrexia; Rash; Renal disorder; Sepsis; Synovial disorder; Synovitis; Tendonitis; Urinary tract infection; Vitamin B12 decreased; Drug ineffective; Incorrect dose administered,serious,2025-02-12,canada,unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown
+24963584,Subdural haematoma,serious,2025-02-13,france,recovered/resolved
+24963620,Nocturia; Insomnia; Bradycardia; Hypotension; Suicidal ideation; Hallucination; Depression,serious,2025-02-13,united kingdom,not recovered/not resolved/ongoing; recovering/resolving; recovered/resolved with sequelae; recovered/resolved with sequelae; recovered/resolved; recovered/resolved; recovered/resolved
+24963798,Condition aggravated; Drug intolerance,serious,2025-02-13,poland,unknown; unknown
+24964204,Hypokalaemia; Tonic clonic movements; Hypomagnesaemia; Hypocalcaemia; Hypophosphataemia,serious,2025-02-13,france,recovered/resolved; recovered/resolved; recovered/resolved; recovering/resolving; recovering/resolving
+24964501,Bicytopenia,serious,2025-02-13,france,recovered/resolved
+24964514,Angioedema; Drug interaction,serious,2025-02-13,france,recovered/resolved; recovered/resolved
+24964515,Acute kidney injury; Cholestasis,serious,2025-02-13,france,recovering/resolving; recovering/resolving
+24964530,Femoral neck fracture,serious,2025-02-13,united kingdom,recovering/resolving
+24964537,Palpitations; Dizziness; Abnormal dreams,serious,2025-02-13,united kingdom,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+24964648,Face oedema; Skin oedema; Epistaxis; Cough,serious,2025-02-13,united kingdom,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; unknown; unknown
+24965125,Fall; Hypotension,serious,2025-02-13,france,recovered/resolved; recovered/resolved
+24965157,Acute kidney injury; Off label use,serious,2025-02-13,france,recovering/resolving; unknown
+24968368,Myalgia,serious,2025-02-14,france,recovered/resolved
+24968502,Eosinophilia,serious,2025-02-14,france,recovering/resolving
+24969537,Atrioventricular block complete; Bradycardia; Bradyarrhythmia; Left ventricular end-diastolic pressure increased; Diastolic dysfunction; Atrioventricular block second degree; Supraventricular extrasystoles; Atrioventricular block; Asthenia; Dizziness; Atrioventricular block complete; Atrioventricular block second degree; Supraventricular extrasystoles; Bradycardia; Bradyarrhythmia; Left ventricular end-diastolic pressure increased; Diastolic dysfunction; Atrioventricular block; Asthenia; Dizziness; Oedema peripheral,serious,2025-02-14,poland,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+24969561,Myalgia; Chest pain; Bradycardia; Heart rate abnormal; Chest discomfort; Diarrhoea,serious,2025-02-14,united kingdom,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; unknown; unknown; recovering/resolving
+24969964,Thrombocytopenia; Febrile neutropenia,serious,2025-02-14,poland,recovered/resolved; recovered/resolved
+24973030,Fall,serious,2025-02-16,france,recovering/resolving
+24973067,Hypotension,serious,2025-02-16,france,recovered/resolved
+24974307,Cardiac arrest; Medication error,serious,2025-02-17,united kingdom,recovered/resolved; unknown
+24979403,Cancer pain; Immune-mediated hepatitis; Immune-mediated hepatitis; Cancer pain; C-reactive protein increased; Infection; Immune-mediated hepatitis; Cancer pain; C-reactive protein increased; Infection,serious,2025-02-18,germany,recovered/resolved; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; recovered/resolved; recovering/resolving; recovered/resolved; not recovered/not resolved/ongoing; recovered/resolved; recovering/resolving; recovered/resolved
+24983830,Depressed level of consciousness; Tremor; Antipsychotic drug level above therapeutic; Potentiating drug interaction,serious,2025-02-19,france,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+24984238,Lactic acidosis; Drug level above therapeutic,serious,2025-02-19,france,fatal; fatal
+24984747,Lactic acidosis; Drug level above therapeutic,serious,2025-02-19,france,recovered/resolved; recovered/resolved
+24988517,Pulmonary embolism; Treatment failure,serious,2025-02-20,united kingdom,recovered/resolved; unknown
+24988692,Liver injury,serious,2025-02-20,IE,recovered/resolved
+24989004,Rash; Face oedema,serious,2025-02-20,france,recovering/resolving; recovering/resolving
+24989105,Abdominal distension; Intrusive thoughts; Urinary retention; Back pain; Gastrointestinal pain; Hyperhidrosis; Tremor; Insomnia; Panic attack,serious,2025-02-20,united kingdom,not recovered/not resolved/ongoing; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+24989291,Eosinophilia; Rash,serious,2025-02-20,france,not recovered/not resolved/ongoing; recovering/resolving
+24989348,Cerebrovascular accident,serious,2025-02-20,italy,unknown
+24989439,Colitis microscopic,serious,2025-02-20,france,not recovered/not resolved/ongoing
+24989454,Acute kidney injury,serious,2025-02-20,france,recovered/resolved
+24989546,Hypercalcaemia,serious,2025-02-20,france,recovering/resolving
+24990334,Otitis media acute; Colitis; Diarrhoea,serious,2025-02-20,eu,unknown; recovered/resolved; recovered/resolved
+24993273,Tendon rupture; Labelled drug-drug interaction issue,serious,2025-02-21,france,recovering/resolving; recovered/resolved
+24997724,Intestinal haemorrhage; Anaemia,serious,2025-02-22,italy,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+24997826,Drug abuse; Intentional self-injury; Suicide attempt; Abdominal pain upper,serious,2025-02-22,italy,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+24997999,Hypokalaemia; Orthostatic hypotension; Potentiating drug interaction,serious,2025-02-22,france,recovering/resolving; recovered/resolved; recovered/resolved
+24998163,Syncope; Electrocardiogram QT prolonged; Sinus bradycardia,serious,2025-02-22,italy,unknown; unknown; unknown
+25006602,Hypertensive emergency; Renal sympathetic nerve ablation; Chronic kidney disease; Heart failure with preserved ejection fraction; Atrial fibrillation; Hypertension; Headache; Sigmoid-shaped ventricular septum; Cardiac hypertrophy; Aortic dilatation; Blood creatinine increased; Left ventricular hypertrophy; QRS axis abnormal; Diastolic dysfunction; Multiple-drug resistance; Drug resistance; Drug ineffective; Hypertensive emergency; Renal sympathetic nerve ablation; Chronic kidney disease; Heart failure with preserved ejection fraction; Atrial fibrillation; Hypertension; Headache; Sigmoid-shaped ventricular septum; Cardiac hypertrophy; Aortic dilatation; Blood creatinine increased; Left ventricular hypertrophy; QRS axis abnormal; Diastolic dysfunction; Multiple-drug resistance; Drug resistance; Drug ineffective,serious,2025-02-25,portugal,not recovered/not resolved/ongoing; unknown; unknown; unknown; unknown; recovering/resolving; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; recovering/resolving; unknown; unknown; not recovered/not resolved/ongoing; unknown; unknown; unknown; unknown; recovering/resolving; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; recovering/resolving; unknown; unknown
+25007035,Drug abuse; Intentional self-injury; Vomiting; Aggression; Agitation,serious,2025-02-25,italy,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25007823,Anti factor V antibody; Shock haemorrhagic; Intra-abdominal haemorrhage; Hypoxia; Hepatic failure; Cell death; Benign recurrent intrahepatic cholestasis; Hypoglycaemia; Coagulopathy; Device related infection; Cerebral haematoma; Shock haemorrhagic; Anti factor V antibody; Intra-abdominal haemorrhage; Hypoxia; Hepatic failure; Cell death; Benign recurrent intrahepatic cholestasis; Hypoglycaemia; Coagulopathy; Device related infection,serious,2025-02-25,france,not recovered/not resolved/ongoing; recovering/resolving; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; fatal; recovering/resolving; not recovered/not resolved/ongoing; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown
+25007836,Acquired haemophilia,serious,2025-02-25,france,recovering/resolving
+25008577,Cerebral haemorrhage,serious,2025-02-25,italy,not recovered/not resolved/ongoing
+25008610,Hypertension; Hypertensive emergency; Renal sympathetic nerve ablation,serious,2025-02-25,portugal,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; unknown
+25008670,Febrile neutropenia,serious,2025-02-25,spain,recovered/resolved
+25008814,Electrocardiogram QT prolonged; Dilated cardiomyopathy; Condition aggravated; Hypocalcaemia; Trousseau^s sign,serious,2025-02-25,italy,recovered/resolved; recovering/resolving; recovering/resolving; recovered/resolved; recovered/resolved
+25008822,Acute kidney injury,serious,2025-02-25,france,recovering/resolving
+25008902,Hypokalaemia; Drug ineffective; Blood albumin decreased,serious,2025-02-25,united kingdom,recovered/resolved; unknown; unknown
+25012228,Vertigo; Headache; Nausea,serious,2025-02-26,united kingdom,recovering/resolving; recovered/resolved; recovered/resolved
+25012604,Hypoglycaemia neonatal; Foetal growth restriction; Foetal heart rate disorder; Maternal exposure during pregnancy; Caesarean section; Term birth; Low birth weight baby; Normal newborn,serious,2025-02-26,france,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown; recovered/resolved
+25013092,Ventricular tachycardia; Blood magnesium decreased; Blood potassium decreased,serious,2025-02-26,united kingdom,unknown; unknown; unknown
+25013240,Cholestasis,serious,2025-02-26,france,recovering/resolving
+25013867,Generalised tonic-clonic seizure,serious,2025-02-26,germany,recovering/resolving
+25013886,Subdural haematoma; Subarachnoid haemorrhage; Muscular weakness,serious,2025-02-26,italy,recovering/resolving; unknown; unknown
+25014028,Drug interaction,serious,2025-02-26,united kingdom,unknown
+25015944,Blister; Joint swelling; Swelling face,serious,2025-02-27,united kingdom,recovering/resolving; recovering/resolving; recovering/resolving
+25016073,Hypokalaemia,serious,2025-02-27,france,recovered/resolved
+25017552,Toxic encephalopathy; Hyperammonaemia; White matter lesion; Facial paralysis; Dysarthria; Confusional state; Amnesia; Disorientation; Electroencephalogram abnormal; Electrocardiogram T wave peaked; Electrocardiogram abnormal; Encephalopathy; Cognitive disorder; Memory impairment; Ammonia increased; Neurological symptom; Altered state of consciousness,serious,2025-02-27,france,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25017714,Hypertension; Pruritus; Back pain; Eye irritation; Lymphadenopathy; Scratch; Lymphadenitis; Head injury; Eye pruritus; Abdominal pain upper; Chest pain; Wrong technique in product usage process,serious,2025-02-27,germany,unknown; not recovered/not resolved/ongoing; recovered/resolved; unknown; unknown; unknown; unknown; unknown; unknown; recovered/resolved; recovered/resolved; unknown
+25017911,Treatment failure,serious,2025-02-27,united kingdom,unknown
+25023087,Traumatic intracranial haemorrhage,serious,2025-02-28,italy,recovering/resolving
+25023514,Loss of consciousness; Orthostatic hypotension,serious,2025-02-28,italy,recovering/resolving; recovering/resolving
+25023607,Cardiogenic shock; Wrong patient,serious,2025-02-28,france,recovered/resolved; recovered/resolved
+25023658,Troponin increased,serious,2025-02-28,france,not recovered/not resolved/ongoing
+25026227,Death; Respiratory depression; Polyneuropathy,serious,2025-03-01,germany,fatal; unknown; unknown
+25028609,Asthenia,serious,2025-03-02,poland,fatal
+25036112,Drug ineffective,serious,2025-03-04,united kingdom,unknown
+25039361,Anal haemorrhage,serious,2025-03-05,poland,recovering/resolving
+25039953,Rhabdomyolysis,serious,2025-03-05,france,recovering/resolving
+25039963,Pemphigus,serious,2025-03-05,france,recovering/resolving
+25040847,Encephalopathy; Anticholinergic syndrome,serious,2025-03-05,france,recovered/resolved; recovered/resolved
+25040902,Asthmatic crisis; Asthma; Condition aggravated; Asthmatic crisis; Asthma; Condition aggravated; Blood pressure inadequately controlled; Asthmatic crisis; Asthma; Condition aggravated; Blood pressure inadequately controlled,serious,2025-03-05,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown; recovered/resolved; recovered/resolved; recovered/resolved; unknown
+25041239,Loss of libido; Erectile dysfunction; Ejaculation delayed,serious,2025-03-05,united kingdom,not recovered/not resolved/ongoing; unknown; unknown
+25043816,Acute kidney injury,serious,2025-03-06,spain,recovered/resolved
+25044279,Pancreatitis acute; Blood potassium increased; Blood creatinine increased,serious,2025-03-06,france,recovered/resolved; unknown; unknown
+25044335,Renal failure,serious,2025-03-06,france,recovering/resolving
+25048586,Blood pressure systolic increased; Nausea; Vision blurred; Headache; Malaise; Product dispensing error; Blood pressure systolic increased; Nausea; Vision blurred; Headache; Malaise; Blood pressure abnormal; Hypertension; Blood pressure increased; Product storage error; Product blister packaging issue; Product dispensing error; Product packaging issue,serious,2025-03-07,united kingdom,unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown
+25049865,Acute kidney injury; Clostridium difficile colitis,serious,2025-03-07,france,recovered/resolved; recovered/resolved
+25055048,Renal impairment; Weight decreased; Feeding disorder; Decreased appetite; Diarrhoea; Vomiting,serious,2025-03-08,italy,unknown; unknown; unknown; recovering/resolving; recovering/resolving; recovered/resolved
+25055082,Swollen tongue; Pharyngeal swelling,serious,2025-03-08,united kingdom,recovered/resolved; recovered/resolved
+25055088,Dry eye,serious,2025-03-08,united kingdom,recovered/resolved
+25055162,Drug interaction,serious,2025-03-08,united kingdom,unknown
+25055194,Cellulitis; Catheter site warmth; Catheter site pain; Catheter site swelling; Rectal haemorrhage; Haemoglobin abnormal; C-reactive protein increased; Red blood cell sedimentation rate increased; Catheter site warmth; Catheter site swelling; Rectal haemorrhage; Catheter site pain; Cellulitis; C-reactive protein increased; Red blood cell sedimentation rate increased; Diarrhoea; Intestinal obstruction; Haemoglobin abnormal; Hypotension,serious,2025-03-08,IE,recovering/resolving; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; recovering/resolving; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; recovering/resolving; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; recovering/resolving; unknown
+25055215,Drug interaction,serious,2025-03-08,united kingdom,unknown
+25055227,Photosensitivity reaction; Miliaria,serious,2025-03-08,united kingdom,recovered/resolved; recovered/resolved
+25062832,Ageusia; Dry mouth; Decreased appetite,serious,2025-03-11,united kingdom,unknown; unknown; unknown
+25063322,Drug interaction,serious,2025-03-11,united kingdom,unknown
+25063910,Rhabdomyolysis; Drug interaction; Cardiac failure congestive; Renal impairment; Acute kidney injury; Hypokalaemia; Myopathy toxic,serious,2025-03-11,eu,recovered/resolved; recovered/resolved; unknown; unknown; recovering/resolving; recovered/resolved; recovering/resolving
+25063935,Dyspnoea; Pulmonary oedema; Hypoacusis; Tendon rupture; Inappropriate schedule of product administration,serious,2025-03-11,germany,unknown; recovered/resolved; not recovered/not resolved/ongoing; unknown; not recovered/not resolved/ongoing
+25066459,Immune-mediated lung disease; Off label use; Immune-mediated lung disease; Off label use,serious,2025-03-12,eu,recovering/resolving; unknown; recovering/resolving; unknown
+25066645,Duodenal ulcer haemorrhage,serious,2025-03-12,united kingdom,recovering/resolving
+25067040,Hyponatraemia,serious,2025-03-12,united kingdom,unknown
+25067414,Syncope; Bladder disorder; Exostosis; General physical health deterioration; Syncope; Urinary retention; Nausea; Vomiting; Headache; Dizziness; Dehydration; Bladder disorder; Exostosis; General physical health deterioration; Off label use,serious,2025-03-12,germany,recovered/resolved; unknown; unknown; unknown; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown; unknown; unknown; unknown
+25067529,Cardiac failure acute; Cardiac failure acute,serious,2025-03-12,germany,unknown; unknown
+25067889,Neuropathy peripheral; Hyponatraemia; Underdose,serious,2025-03-12,poland,not recovered/not resolved/ongoing; unknown; unknown
+25077217,Loss of consciousness; Syncope,serious,2025-03-14,italy,recovering/resolving; recovering/resolving
+25078744,Acute kidney injury; Fall,serious,2025-03-14,france,recovering/resolving; recovering/resolving
+25080666,Hemiparesis; Paraesthesia,serious,2025-03-15,united kingdom,recovered/resolved; recovered/resolved
+25080914,Atrioventricular block complete; Hyperkalaemia,serious,2025-03-15,france,recovered/resolved; recovered/resolved
+25080935,Fall; Haematoma,serious,2025-03-15,france,fatal; fatal
+25081317,Cutaneous vasculitis; Anuria; Acute pulmonary oedema; Dyspnoea; Hyperkalaemia; Renal failure,serious,2025-03-16,spain,unknown; unknown; unknown; unknown; unknown; unknown
+25087457,Drug ineffective; Bradycardia,serious,2025-03-18,portugal,unknown; unknown
+25088417,Lactic acidosis; Drug level increased,serious,2025-03-18,france,recovered/resolved; recovered/resolved
+25088953,Leukopenia; Renal abscess,serious,2025-03-18,france,recovered/resolved; unknown
+25093452,Vomiting; Tremor; Overdose,serious,2025-03-19,france,recovered/resolved; recovered/resolved; recovered/resolved
+25093622,Erectile dysfunction; Sexual dysfunction,serious,2025-03-19,france,recovered/resolved; unknown
+25097898,Cardiac disorder; Labelled drug-drug interaction issue; Drug interaction,serious,2025-03-20,france,unknown; unknown; unknown
+25098189,Acute kidney injury; Confusional state; Dysstasia; Vomiting; Metabolic acidosis,serious,2025-03-20,italy,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25099895,Foetal heart rate disorder; Neonatal respiratory depression; Foetal growth restriction; Maternal exposure during pregnancy; Neonatal gastrointestinal disorder; Premature baby; Neonatal hyperglycaemia; Hospitalisation; Transfusion,serious,2025-03-20,france,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25100240,Foetal growth restriction; Neonatal respiratory depression; Maternal exposure during pregnancy; Premature baby; Neonatal gastrointestinal disorder; Hospitalisation,serious,2025-03-20,france,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25103643,Electrocardiogram QT prolonged; Sinus bradycardia,serious,2025-03-21,germany,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25103650,Delirium; Aggression,serious,2025-03-21,germany,recovered/resolved; recovered/resolved
+25103779,Thrombotic microangiopathy; Bronchial obstruction; Herpes virus infection; Neoplasm progression,serious,2025-03-21,france,unknown; unknown; unknown; unknown
+25104878,Swollen tongue; Pruritus,serious,2025-03-21,united kingdom,recovered/resolved; recovered/resolved
+25108310,Extremity necrosis,serious,2025-03-22,france,unknown
+25108470,Acute kidney injury,serious,2025-03-22,france,recovering/resolving
+25108665,Chest pain; Dyspnoea; Hypotension; Bundle branch block right; Chest pain; Dyspnoea; Hypotension; Bundle branch block right,serious,2025-03-22,eu,unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown
+25117025,Ototoxicity,serious,2025-03-25,united kingdom,unknown
+25117268,Pulmonary alveolar haemorrhage,serious,2025-03-25,france,not recovered/not resolved/ongoing
+25117300,Acute kidney injury,serious,2025-03-25,italy,recovering/resolving
+25121537,Sinus node dysfunction,serious,2025-03-26,france,recovering/resolving
+25122724,Dyspnoea; Cough; Wheezing,serious,2025-03-26,united kingdom,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25123019,Microcephaly; Maternal exposure during pregnancy; Foetal growth restriction; Foetal heart rate disorder; Term birth; Low birth weight baby; Transposition of the great vessels,serious,2025-03-26,france,unknown; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25123074,Loss of consciousness; Abdominal pain upper,serious,2025-03-26,united kingdom,recovered/resolved; recovered/resolved
+25123104,Pemphigoid,serious,2025-03-26,france,not recovered/not resolved/ongoing
+25123726,Acute kidney injury; Atrial fibrillation; Cardiac failure; Respiratory failure; Haemorrhoidal haemorrhage; Hyperglycaemia; Rectal haemorrhage; Neuropathy peripheral; Neutropenia; Dry skin; Skin exfoliation; Erythema; Decreased appetite; Weight decreased,serious,2025-03-26,portugal,unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown
+25128211,Melaena,serious,2025-03-27,united kingdom,recovered/resolved
+25128264,Treatment failure,serious,2025-03-27,united kingdom,recovering/resolving
+25132371,Hypercapnic coma; Acute kidney injury; Drug abuse; Neurological decompensation; Respiratory acidosis; Toxicity to various agents; Drug interaction,serious,2025-03-28,germany,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25132695,Thrombocytopenia; Haematoma muscle; Condition aggravated; Anaemia,serious,2025-03-28,france,recovered/resolved; recovering/resolving; recovering/resolving; recovered/resolved
+25133337,Cardiac failure acute; Sinus bradycardia,serious,2025-03-28,france,recovered/resolved; recovered/resolved
+25134409,Transient ischaemic attack; Dysarthria,serious,2025-03-28,italy,recovering/resolving; recovering/resolving
+25134451,Pemphigoid,serious,2025-03-28,france,not recovered/not resolved/ongoing
+25134452,Infusion related reaction,serious,2025-03-28,italy,recovered/resolved
+25134771,Muscle spasms,serious,2025-03-28,united kingdom,recovered/resolved
+25134870,Hepatic cytolysis; Hepatitis; Epistaxis; Paraesthesia oral; Dry mouth; Weight decreased; Decreased appetite,serious,2025-03-28,france,recovering/resolving; recovered/resolved; not recovered/not resolved/ongoing; unknown; unknown; unknown; unknown
+25137541,Cardiogenic shock,serious,2025-03-29,france,recovering/resolving
+25137551,Thrombocytopenia; Autoimmune haemolytic anaemia,serious,2025-03-29,france,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25137573,Immune thrombocytopenia,serious,2025-03-29,france,not recovered/not resolved/ongoing
+25137580,Sinus tachycardia; Syncope; Somnolence; Malaise; Sinus tachycardia; Syncope; Somnolence; Malaise; Confusional state; Dysarthria,serious,2025-03-29,france,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown
+25137726,Sepsis; Nephrotic syndrome,serious,2025-03-29,italy,recovered/resolved; recovered/resolved
+25137754,Endocarditis staphylococcal,serious,2025-03-29,france,fatal
+25137777,Clostridium difficile colitis,serious,2025-03-29,italy,recovered/resolved
+25137866,Renal failure; Drug reaction with eosinophilia and systemic symptoms; Rash morbilliform; Periorbital oedema; Lymphadenopathy; Eosinophilia,serious,2025-03-29,italy,recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving
+25139255,Confusional state; Hypotension,serious,2025-03-31,france,recovered/resolved; recovered/resolved
+25139308,Joint swelling,serious,2025-03-31,united kingdom,recovered/resolved
+25139563,Subdural haematoma,serious,2025-03-31,united kingdom,recovered/resolved
+25143695,Lactic acidosis,serious,2025-04-01,italy,recovered/resolved
+25143922,Cardiac amyloidosis; Loss of consciousness; Orthostatic hypotension; Dyspnoea; Chest pain; Hypokalaemia; Circulatory collapse,serious,2025-04-01,united kingdom,unknown; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25143930,Hepatitis,serious,2025-04-01,united kingdom,recovered/resolved
+25144761,Lactic acidosis; Shock; Acute kidney injury; Poisoning deliberate,serious,2025-04-01,france,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25144939,Pyrexia,serious,2025-04-01,belgium,recovered/resolved
+25148867,Immune-mediated lung disease; Dysphagia; Hypotension,serious,2025-04-02,germany,recovered/resolved; recovered/resolved; recovered/resolved
+25149267,Hyperkalaemia,serious,2025-04-02,italy,recovered/resolved
+25149308,Neuroleptic malignant syndrome; Drug interaction,serious,2025-04-02,france,recovered/resolved; recovered/resolved
+25153169,Foetal growth restriction; Maternal exposure during pregnancy; Term birth; Normal newborn,serious,2025-04-03,france,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25154394,Haemorrhage intracranial; Thrombocytopenia,serious,2025-04-03,united kingdom,not recovered/not resolved/ongoing; recovered/resolved
+25159299,Syncope; Fall; Gait disturbance; Dizziness,serious,2025-04-04,germany,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25163535,Renal impairment; Gastrointestinal haemorrhage,serious,2025-04-05,poland,recovering/resolving; recovering/resolving
+25163868,Hyperthyroidism; Blood thyroid stimulating hormone abnormal; Muscle spasms; Oedema peripheral,serious,2025-04-05,germany,unknown; not recovered/not resolved/ongoing; unknown; unknown
+25164028,Fournier^s gangrene; Septic shock,serious,2025-04-05,france,fatal; fatal
+25164055,Pancreatitis acute,serious,2025-04-05,france,recovered/resolved
+25165561,Agranulocytosis; Cholestatic liver injury,serious,2025-04-07,france,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25166634,Hypokalaemia,serious,2025-04-07,france,recovered/resolved
+25166741,Gynaecomastia,serious,2025-04-07,france,recovered/resolved
+25166932,Migraine,serious,2025-04-07,united kingdom,not recovered/not resolved/ongoing
+25170438,Seizure; Arthralgia; Discomfort; Skin burning sensation; Joint effusion; Dyspnoea; Anxiety; Tremor; Nausea; Paraesthesia; Myalgia; Chills; Hypoaesthesia; Blood pressure increased; Reaction to excipient; Exposure via partner; Adverse drug reaction; Exposure via inhalation; Accidental exposure to product; Product complaint; Product formulation issue; Product substitution issue,serious,2025-04-08,FI,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; unknown; unknown; not recovered/not resolved/ongoing; unknown; unknown; unknown; unknown; unknown
+25170910,Hypotension,serious,2025-04-08,france,recovered/resolved
+25171388,Maternal exposure during pregnancy; Premature baby; Low birth weight baby,serious,2025-04-08,france,recovered/resolved; recovered/resolved; recovered/resolved
+25171693,Acute kidney injury; Sinus bradycardia; Hypotension; Disturbance in attention; Wrong patient received product,serious,2025-04-08,france,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25172780,Rash morbilliform,serious,2025-04-08,france,recovering/resolving
+25176112,Lip oedema,serious,2025-04-09,france,recovered/resolved
+25176655,Atrial fibrillation; Heart rate increased,serious,2025-04-09,united kingdom,recovered/resolved; recovered/resolved
+25177139,Acute kidney injury; Dysphagia; General physical health deterioration,serious,2025-04-09,france,fatal; fatal; fatal
+25181463,Chest pain; Condition aggravated; Orthostatic hypotension,serious,2025-04-10,united kingdom,recovered/resolved; recovered/resolved; recovered/resolved
+25181557,Acute kidney injury; Hypotension; Atrioventricular block,serious,2025-04-10,france,recovering/resolving; recovering/resolving; recovering/resolving
+25181724,Ileus; Abdominal pain,serious,2025-04-10,germany,recovering/resolving; recovering/resolving
+25182125,Syncope,serious,2025-04-10,italy,recovered/resolved
+25187835,Suicide attempt; Loss of consciousness; Suicidal ideation; Hallucination; auditory; Cerebral infarction; Drug interaction,serious,2025-04-11,germany,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown; unknown; unknown
+25191358,Tubulointerstitial nephritis,serious,2025-04-11,france,not recovered/not resolved/ongoing
+25191362,Chronic kidney disease; Lactic acidosis,serious,2025-04-11,spain,recovered/resolved; recovered/resolved
+25191366,Intestinal haematoma; Renal haematoma; Pyelonephritis acute; Haematuria,serious,2025-04-11,france,recovering/resolving; recovering/resolving; recovered/resolved; recovered/resolved
+25191370,Amaurosis,serious,2025-04-11,france,recovered/resolved
+25191382,Acute kidney injury,serious,2025-04-11,france,not recovered/not resolved/ongoing
+25197782,Vertigo; Visual impairment; Diplopia; Drug monitoring procedure not performed; Aura; Balance disorder; Gait disturbance; Dizziness,serious,2025-04-15,united kingdom,not recovered/not resolved/ongoing; unknown; unknown; unknown; unknown; unknown; unknown; unknown
+25198763,Respiratory syncytial virus infection; Drug interaction; Overdose,serious,2025-04-15,france,unknown; unknown; unknown
+25202021,Bone marrow failure,serious,2025-04-16,france,recovered/resolved
+25202610,Erythema,serious,2025-04-16,france,recovering/resolving
+25206298,Therapeutic response changed,serious,2025-04-17,germany,recovered/resolved
+25206340,Pancytopenia; Acute kidney injury,serious,2025-04-17,france,recovered/resolved; recovered/resolved
+25206481,Linear IgA disease,serious,2025-04-17,france,recovered/resolved
+25206508,Myasthenia gravis; Faeces discoloured; Respiratory failure; Death; Toxicity to various agents,serious,2025-04-17,eu,fatal; fatal; fatal; fatal; fatal
+25211549,Liver injury,serious,2025-04-18,united kingdom,not recovered/not resolved/ongoing
+25213392,Wheezing; Dyspnoea; Fatigue; Malaise,serious,2025-04-18,united kingdom,recovered/resolved; unknown; unknown; unknown
+25216918,Skin erosion,serious,2025-04-19,france,not recovered/not resolved/ongoing
+25217031,IVth nerve paralysis; IgA nephropathy; Drug ineffective; COVID-19,serious,2025-04-19,eu,unknown; unknown; unknown; unknown
+25217359,Interstitial lung disease,serious,2025-04-20,france,not recovered/not resolved/ongoing
+25218216,Dry mouth,serious,2025-04-21,united kingdom,not recovered/not resolved/ongoing
+25223687,Oedema peripheral; Drug ineffective; Drug effective for unapproved indication,serious,2025-04-22,italy,not recovered/not resolved/ongoing; unknown; recovered/resolved
+25224052,Hyperthyroidism; Neutropenia; Heart rate increased; Sinus tachycardia; Therapeutic response decreased,serious,2025-04-22,italy,unknown; unknown; unknown; unknown; unknown
+25229228,Swelling; Rash; Back pain,serious,2025-04-23,united kingdom,recovered/resolved; recovered/resolved; recovering/resolving
+25229565,Hypoglycaemia neonatal; Neonatal respiratory distress; Maternal exposure during pregnancy,serious,2025-04-23,france,recovered/resolved; recovered/resolved; recovered/resolved
+25229672,Hypotension; Respiratory failure; Bradycardia; Intentional product misuse,serious,2025-04-23,germany,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25229871,Renal tubular disorder,serious,2025-04-23,france,not recovered/not resolved/ongoing
+25233240,Thrombocytopenia,serious,2025-04-24,france,unknown
+25234657,Shock haemorrhagic; Retroperitoneal haematoma; Blood creatinine increased; Abdominal rigidity; Abdominal distension; Activated partial thromboplastin time shortened; Haemoglobin decreased; International normalised ratio increased; Overdose,serious,2025-04-24,france,unknown; not recovered/not resolved/ongoing; unknown; unknown; unknown; unknown; unknown; recovered/resolved; recovered/resolved
+25238700,Hypothyroidism,serious,2025-04-25,germany,not recovered/not resolved/ongoing
+25239144,Chronic obstructive pulmonary disease; Alanine aminotransferase increased,serious,2025-04-25,united kingdom,unknown; unknown
+25239246,Cerebrovascular accident; Cerebral haemorrhage,serious,2025-04-25,united kingdom,fatal; not recovered/not resolved/ongoing
+25239411,Hypothyroidism; Neutropenia; Fatigue; Abdominal pain; Diarrhoea; Nausea; Rash; Intentional product use issue,serious,2025-04-25,germany,recovered/resolved; recovered/resolved; not recovered/not resolved/ongoing; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown
+25241950,Sleep disorder; Hypnopompic hallucination,serious,2025-04-26,IE,recovering/resolving; recovered/resolved
+25242442,Hepatotoxicity; Acute kidney injury; Rhabdomyolysis; Drug interaction; Myopathy,serious,2025-04-27,spain,unknown; recovering/resolving; recovering/resolving; unknown; unknown
+25242443,Therapy partial responder,serious,2025-04-27,spain,unknown
+25243162,Syncope,serious,2025-04-28,italy,recovering/resolving
+25243204,Arthritis reactive; Rash,serious,2025-04-28,united kingdom,recovered/resolved; recovered/resolved
+25243486,Ventricular tachycardia; Torsade de pointes; Long QT syndrome; Electrocardiogram QT prolonged; Hypokalaemia; Syncope; Dizziness; Asthenia; Sinus rhythm; Ventricular arrhythmia,serious,2025-04-28,poland,recovered/resolved with sequelae; recovered/resolved with sequelae; recovering/resolving; recovered/resolved with sequelae; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovered/resolved with sequelae; recovered/resolved with sequelae
+25243980,Somnolence; Disturbance in attention; Hyperglycaemia; Wrong patient received product,serious,2025-04-28,france,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25244377,Suicide attempt; Hypotonia; Toxicity to various agents,serious,2025-04-28,poland,recovering/resolving; recovering/resolving; recovering/resolving
+25248790,Cerebrovascular accident; Oedema peripheral; Pain; Micturition disorder; Sleep disorder; Fluid retention; Dizziness; Hypoaesthesia; Peripheral swelling; Joint swelling; Abdominal distension,serious,2025-04-29,spain,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25249931,Toxicity to various agents; Interstitial lung disease; Respiratory failure; Oedema peripheral; Bronchitis; Adverse drug reaction,serious,2025-04-29,germany,not recovered/not resolved/ongoing; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25250858,Factor X deficiency; Drug ineffective,serious,2025-04-29,france,unknown; unknown
+25250922,Alcoholism; Drug dependence; Somnolence; Sleep disorder; Speech disorder; Feeling drunk; Labelled drug-disease interaction issue; Product substitution issue,serious,2025-04-29,germany,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown
+25251152,Chest discomfort; Chills; Hyperhidrosis; Headache,serious,2025-04-29,italy,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25254595,Suicide attempt; Toxicity to various agents,serious,2025-04-30,poland,unknown; unknown
+25256153,Electrocardiogram QRS complex shortened; Suicide attempt; Intentional overdose,serious,2025-04-30,HR,unknown; unknown; unknown
+25258556,Angioedema,serious,2025-05-01,united kingdom,recovering/resolving
+25258834,Septic shock; Atrial fibrillation; Renal failure; Respiratory failure; Thrombocytopenia; Hypokalaemia; Sepsis; Seizure; Malignant neoplasm progression; Anaemia,serious,2025-05-01,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown; recovered/resolved; unknown; unknown
+25258902,Electrocardiogram QT prolonged; Diarrhoea,serious,2025-05-01,france,recovered/resolved; recovered/resolved
+25259138,Hyponatraemia; Confusional state; Fatigue; Nausea,serious,2025-05-01,united kingdom,not recovered/not resolved/ongoing; recovered/resolved with sequelae; not recovered/not resolved/ongoing; recovering/resolving
+25259190,Hypotension; Bradycardia,serious,2025-05-01,france,recovered/resolved; recovered/resolved
+25262968,Erectile dysfunction; Hot flush,serious,2025-05-02,united kingdom,recovered/resolved; recovered/resolved
+25263047,Dyspnoea; Hypotension,serious,2025-05-02,italy,fatal; fatal
+25263173,Craniofacial fracture; Inappropriate antidiuretic hormone secretion; Immobile; Fatigue; Dizziness; Fall; Mobility decreased; Constipation; Dysphagia; Contusion; Fear of falling; Wrong dose; Incorrect dose administered,serious,2025-05-02,germany,unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown
+25265598,Sudden death,serious,2025-05-03,germany,fatal
+25265690,Rash macular; Pruritus; Throat irritation,serious,2025-05-03,portugal,recovered/resolved; recovered/resolved; recovered/resolved
+25265786,Heart rate decreased; Sudden hearing loss; Fatigue; Peripheral coldness; Pruritus,serious,2025-05-03,united kingdom,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25265801,IgA nephropathy; IVth nerve paralysis; Drug ineffective; COVID-19,serious,2025-05-03,united kingdom,unknown; unknown; unknown; unknown
+25271690,Myositis,serious,2025-05-06,united kingdom,not recovered/not resolved/ongoing
+25272045,Medication error; Asthenia,serious,2025-05-06,united kingdom,unknown; not recovered/not resolved/ongoing
+25277387,Gastrooesophageal reflux disease; Paraesthesia,serious,2025-05-07,united kingdom,recovering/resolving; recovering/resolving
+25278828,Cardiac failure congestive; Sepsis; Acute myeloid leukaemia; Multiple organ dysfunction syndrome; Disease progression; Thrombocytopenia,serious,2025-05-07,italy,fatal; fatal; fatal; fatal; fatal; not recovered/not resolved/ongoing
+25282363,Hepatic cytolysis,serious,2025-05-08,france,recovering/resolving
+25282743,Nightmare; Acute kidney injury; Hallucination; visual,serious,2025-05-08,france,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; recovered/resolved; unknown
+25282819,Haemorrhage intracranial; Thrombocytopenia,serious,2025-05-08,united kingdom,not recovered/not resolved/ongoing; recovered/resolved
+25282914,Colitis; Febrile bone marrow aplasia,serious,2025-05-08,france,recovered/resolved; recovered/resolved
+25282958,Agranulocytosis; Neutropenic sepsis; Abdominal pain; Nausea,serious,2025-05-08,united kingdom,recovered/resolved; unknown; unknown; unknown
+25286328,Loss of consciousness,serious,2025-05-09,italy,recovering/resolving
+25286488,Acute kidney injury; Anaemia,serious,2025-05-09,france,recovered/resolved; recovered/resolved
+25286888,Hypokalaemia; Hyponatraemia; Osmotic demyelination syndrome; Confusional state; Electrolyte imbalance; Somnolence,serious,2025-05-09,united kingdom,recovered/resolved with sequelae; recovered/resolved with sequelae; unknown; unknown; unknown; unknown
+25286895,Herpes zoster,serious,2025-05-09,france,recovered/resolved with sequelae
+25287192,Hypertension; Heart rate irregular; Hyperhidrosis,serious,2025-05-09,united kingdom,recovered/resolved; recovered/resolved; recovered/resolved
+25287381,Transaminases abnormal; Liver function test abnormal,serious,2025-05-09,united kingdom,unknown; unknown
+25287571,Hyponatraemia,serious,2025-05-09,united kingdom,recovered/resolved
+25287807,Hypomagnesaemia; Hypocalcaemia; Electrocardiogram QT prolonged,serious,2025-05-09,france,recovered/resolved; recovered/resolved; recovered/resolved
+25298788,Fall; Acute kidney injury; Hypotension; Dysarthria; Diarrhoea; Hallucination; Hypokalaemia; Syncope; Electrolyte imbalance; Hyponatraemia; Restlessness,serious,2025-05-12,eu,recovered/resolved; unknown; unknown; unknown; unknown; unknown; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown
+25299031,Erectile dysfunction,serious,2025-05-12,spain,recovering/resolving
+25299145,Rash maculo-papular; Hepatic cytolysis; Acute kidney injury,serious,2025-05-12,france,recovering/resolving; recovering/resolving; recovered/resolved
+25307220,Cardiac failure; Angina pectoris; Hypokalaemia; Pelvic organ prolapse; Heart rate decreased; Peripheral coldness; Insomnia; Fatigue; Asthenia; Polyuria; Diarrhoea; Urinary incontinence; Intentional product use issue; Intentional product misuse,serious,2025-05-13,france,unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; unknown; unknown; unknown
+25310411,Asthenia; Asthenia; Anaemia; Wolff-Parkinson-White syndrome; Hyponatraemia,serious,2025-05-14,eu,not recovered/not resolved/ongoing; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25310526,Depression; Nausea; Dyspnoea; Panic attack,serious,2025-05-14,united kingdom,recovering/resolving; recovering/resolving; recovering/resolving; recovered/resolved
+25317988,Somnolence; Drug ineffective,serious,2025-05-15,italy,recovered/resolved; unknown
+25318310,Acidosis; Oliguria; Vomiting; Diarrhoea,serious,2025-05-15,italy,recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving
+25318420,Acute myocardial infarction; Acute coronary syndrome,serious,2025-05-15,united kingdom,unknown; recovered/resolved
+25318424,Diplopia,serious,2025-05-15,united kingdom,recovered/resolved
+25318484,Acute kidney injury,serious,2025-05-15,united kingdom,recovered/resolved
+25318568,Premature baby; Low birth weight baby; Maternal exposure during pregnancy,serious,2025-05-15,france,recovered/resolved; recovered/resolved; recovered/resolved
+25321874,IVth nerve paralysis,serious,2025-05-16,united kingdom,unknown
+25323837,Pancreatitis,serious,2025-05-16,germany,recovered/resolved
+25327402,Fall; Contusion; Craniofacial fracture; Mobility decreased; Renal impairment; Inappropriate antidiuretic hormone secretion; Medication error; Immobile; Blood pressure decreased; Dizziness; Constipation; Fatigue; Lethargy; Dysphagia; Hyponatraemia; Prescribed overdose; Fear of falling; Incorrect dose administered; Craniofacial fracture; Inappropriate antidiuretic hormone secretion; Fall; Medication error; Contusion; Mobility decreased; Renal impairment; Immobile; Hyponatraemia; Lethargy; Blood pressure decreased; Dizziness; Constipation; Fatigue; Dysphagia; Prescribed overdose; Fear of falling; Incorrect dose administered,serious,2025-05-17,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown; recovered/resolved; recovered/resolved; unknown; unknown; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown; recovered/resolved; unknown; unknown; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown; unknown; recovered/resolved; recovered/resolved; unknown; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown; unknown
+25327503,Agranulocytosis,serious,2025-05-17,france,recovered/resolved
+25327507,Cardiac failure; Angina pectoris; Hypokalaemia; Urinary incontinence; Pelvic organ prolapse; Polyuria; Heart rate decreased; Peripheral coldness; Insomnia; Fatigue; Asthenia; Diarrhoea,serious,2025-05-17,france,unknown; unknown; unknown; unknown; unknown; not recovered/not resolved/ongoing; unknown; unknown; unknown; unknown; unknown; not recovered/not resolved/ongoing
+25333893,Urinary retention; Dysuria; Oedema peripheral; Product substitution; Weight increased; Oxygen saturation decreased,serious,2025-05-20,france,unknown; recovered/resolved; recovered/resolved; unknown; recovered/resolved; recovered/resolved
+25333958,Motor dysfunction; Myalgia,serious,2025-05-20,italy,recovering/resolving; recovering/resolving
+25335387,Angioedema; Drug interaction; Diarrhoea,serious,2025-05-20,france,unknown; unknown; unknown
+25336030,Acute generalised exanthematous pustulosis,serious,2025-05-20,france,recovered/resolved
+25336046,Oesophageal candidiasis; Oral candidiasis,serious,2025-05-20,france,recovered/resolved; recovered/resolved
+25339473,Peripheral swelling,serious,2025-05-21,united kingdom,unknown
+25339477,Calculus urinary,serious,2025-05-21,france,not recovered/not resolved/ongoing
+25340570,Tinnitus; Tachycardia,serious,2025-05-21,united kingdom,not recovered/not resolved/ongoing; unknown
+25340982,Renal impairment; Renal impairment,serious,2025-05-21,eu,recovering/resolving; recovered/resolved
+25341255,Arrhythmia; Serotonin syndrome; Ventricular arrhythmia; Disease risk factor; Drug interaction; Drug-disease interaction; Nausea; Vomiting; Dehydration; Electrolyte imbalance; No adverse event,serious,2025-05-21,eu,unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown
+25345749,Loss of consciousness,serious,2025-05-22,italy,recovering/resolving
+25346246,Hypomagnesaemia; Hypokalaemia,serious,2025-05-22,united kingdom,recovered/resolved; recovered/resolved
+25350246,Anaphylactic reaction,serious,2025-05-23,france,recovered/resolved
+25351249,Sinoatrial block; Accidental overdose; Hypotension,serious,2025-05-23,france,recovering/resolving; recovering/resolving; recovering/resolving
+25351254,Haemorrhagic stroke; Urinary retention; Hypertension,serious,2025-05-23,france,recovered/resolved with sequelae; recovered/resolved; recovered/resolved with sequelae
+25351450,Eyelid injury; Rash scarlatiniform; Pruritus,serious,2025-05-23,france,not recovered/not resolved/ongoing; recovering/resolving; recovering/resolving
+25352070,Drug interaction,serious,2025-05-23,united kingdom,unknown
+25355021,Sepsis; Poisoning,serious,2025-05-24,united kingdom,fatal; recovered/resolved
+25355679,Melaena; Abdominal pain; Malaise,serious,2025-05-25,spain,recovered/resolved; recovered/resolved; recovered/resolved
+25355693,Electrocardiogram QRS complex shortened; Suicide attempt; Intentional overdose,serious,2025-05-25,HR,unknown; unknown; unknown
+25356717,Motor dysfunction; Myalgia,serious,2025-05-26,italy,recovering/resolving; recovering/resolving
+25357821,Labelled drug-drug interaction issue; Central nervous system haemorrhage; Drug interaction,serious,2025-05-26,poland,unknown; unknown; unknown
+25358018,Polyarthritis,serious,2025-05-26,france,recovering/resolving
+25358067,Atrioventricular block; Bradycardia; Overdose,serious,2025-05-26,france,recovered/resolved; recovered/resolved; recovered/resolved
+25358250,Off label use,serious,2025-05-26,UA,unknown
+25362159,Acute kidney injury; Oedema peripheral,serious,2025-05-27,france,recovered/resolved; recovered/resolved
+25366264,Cyanopsia,serious,2025-05-28,united kingdom,recovering/resolving
+25367757,Myocardial infarction; Atrial fibrillation; Cardiac failure chronic; Dyslipidaemia; Cardiac failure; Drug abuse; Off label use,serious,2025-05-28,poland,unknown; unknown; unknown; unknown; recovering/resolving; unknown; unknown
+25372181,Acute kidney injury; Rhabdomyolysis; Hyperkalaemia; Blood thyroid stimulating hormone increased; Hepatic function abnormal; Metabolic acidosis; Decreased appetite; Diarrhoea; Labelled drug-drug interaction issue; Acute kidney injury; Rhabdomyolysis; Hyperkalaemia; Blood thyroid stimulating hormone increased; Hepatic function abnormal; Metabolic acidosis; Decreased appetite; Diarrhoea; Labelled drug-drug interaction issue,serious,2025-05-29,belgium,recovered/resolved; recovered/resolved; recovered/resolved; not recovered/not resolved/ongoing; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown; recovered/resolved; recovered/resolved; recovered/resolved; not recovered/not resolved/ongoing; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown
+25376854,Serotonin syndrome; Neuroleptic malignant syndrome,serious,2025-05-30,united kingdom,recovered/resolved; recovered/resolved
+25378495,Hepatitis acute,serious,2025-05-30,france,recovering/resolving
+25381810,Ventricular arrhythmia; Drug interaction,serious,2025-05-31,poland,unknown; unknown
+25381915,Femoral neck fracture; Dizziness; Fall,serious,2025-05-31,united kingdom,unknown; unknown; recovered/resolved
+25381958,Haemoptysis; Contusion,serious,2025-05-31,united kingdom,recovered/resolved; recovered/resolved
+25382381,Drug ineffective,serious,2025-06-01,germany,unknown
+25388281,Diarrhoea; Renal pain; Anaemia; Pruritus; Rash,serious,2025-06-03,portugal,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25388525,Extrasystoles; Heart rate decreased; Peripheral coldness; Fatigue; Sleep disorder; Alopecia; Dizziness; Abdominal distension,serious,2025-06-03,united kingdom,not recovered/not resolved/ongoing; unknown; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; unknown; unknown
+25388850,Clostridium difficile infection,serious,2025-06-03,united kingdom,recovering/resolving
+25389249,Drug ineffective; Therapy non-responder; Intentional product use issue; Off label use,serious,2025-06-03,france,unknown; unknown; unknown; unknown
+25389536,Vomiting; Nausea; Drug ineffective,serious,2025-06-03,spain,unknown; unknown; unknown
+25389670,Atrial fibrillation; Hyperthyroidism; Ventricular tachycardia; Mitral valve incompetence,serious,2025-06-03,united states,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25393094,Hypertriglyceridaemia; Off label use,serious,2025-06-04,italy,unknown; unknown
+25393833,Multiple acyl-coenzyme A dehydrogenase deficiency; Wheelchair user; Muscular weakness; Dysphagia,serious,2025-06-04,sweden,unknown; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; unknown
+25393936,Acute kidney injury,serious,2025-06-04,italy,fatal
+25394964,Gastrointestinal disorder; Acute kidney injury; Lactic acidosis; Hyperkalaemia; Shock,serious,2025-06-04,france,fatal; fatal; fatal; fatal; fatal
+25395270,Liver function test abnormal,serious,2025-06-04,united kingdom,recovered/resolved
+25400327,Haematochezia,serious,2025-06-05,united kingdom,recovered/resolved
+25400397,Acute kidney injury,serious,2025-06-05,united kingdom,unknown
+25400812,Fatigue; Lethargy,serious,2025-06-05,united kingdom,recovered/resolved; recovered/resolved
+25401071,Suicide attempt; Toxicity to various agents; Bradycardia,serious,2025-06-05,poland,recovered/resolved; recovered/resolved; recovered/resolved
+25404945,Cardiogenic shock; Poisoning; Overdose; Cardiogenic shock; Poisoning; Overdose,serious,2025-06-06,eu,unknown; unknown; unknown; unknown; unknown; unknown
+25405117,Diplegia,serious,2025-06-06,france,recovering/resolving
+25406074,Drug reaction with eosinophilia and systemic symptoms,serious,2025-06-06,france,recovered/resolved
+25409056,Atrial fibrillation; Bradycardia; Sinus node dysfunction; Overdose; Drug ineffective; Chronotropic incompetence; Intentional product use issue; Product use issue; Off label use,serious,2025-06-07,france,recovered/resolved; recovered/resolved; recovered/resolved; unknown; unknown; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25409237,Acute kidney injury,serious,2025-06-07,france,recovered/resolved
+25409243,Subacute cutaneous lupus erythematosus,serious,2025-06-07,france,recovered/resolved
+25409374,Brain fog; Medication error,serious,2025-06-07,united kingdom,not recovered/not resolved/ongoing; unknown
+25409428,Dyspnoea; Medication error,serious,2025-06-07,united kingdom,recovered/resolved; unknown
+25410761,Acute kidney injury,serious,2025-06-09,united kingdom,not recovered/not resolved/ongoing
+25411668,Hypertensive crisis; Dizziness,serious,2025-06-09,united kingdom,recovering/resolving; unknown
+25412577,Drug ineffective,serious,2025-06-09,italy,unknown
+25422712,Drug resistance; Blood pressure increased; Drug ineffective; Off label use,serious,2025-06-11,italy,unknown; unknown; recovering/resolving; unknown
+25428113,Walking aid user; Arthralgia; Muscle tightness; Pain in extremity; Off label use; Walking aid user; Arthralgia; Muscle tightness; Pain in extremity; Off label use,serious,2025-06-12,united kingdom,recovering/resolving; recovering/resolving; recovered/resolved; recovering/resolving; unknown; recovering/resolving; recovering/resolving; recovered/resolved; recovering/resolving; unknown
+25428644,Drug ineffective,serious,2025-06-12,poland,unknown
+25428646,Fluid retention; Hypertension; Osteoporosis; Ocular hyperaemia; Weight increased; Arthralgia,serious,2025-06-12,united kingdom,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; unknown; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25432209,Delirium,serious,2025-06-13,united kingdom,recovered/resolved
+25432749,Syncope; Fatigue; Fibrin D dimer increased,serious,2025-06-13,germany,recovered/resolved; not recovered/not resolved/ongoing; unknown
+25432788,Chest discomfort,serious,2025-06-13,united kingdom,recovered/resolved
+25437825,Leriche syndrome; Peripheral artery occlusion; Infarction; Peripheral ischaemia; Peripheral arterial occlusive disease; Splenic infarction; Renal infarct,serious,2025-06-16,poland,unknown; unknown; unknown; unknown; unknown; unknown; unknown
+25438412,Fall; Epistaxis,serious,2025-06-16,france,fatal; fatal
+25439832,Acute kidney injury,serious,2025-06-16,italy,recovered/resolved
+25442830,Supraventricular tachycardia; Condition aggravated,serious,2025-06-17,united kingdom,recovered/resolved; recovered/resolved
+25443131,Asthenia; Gait disturbance; Speech disorder; Sinus bradycardia; Hypotension; Product administration error,serious,2025-06-17,france,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25443354,Mixed liver injury; Condition aggravated,serious,2025-06-17,france,recovering/resolving; recovering/resolving
+25444366,Myositis; Liver disorder,serious,2025-06-17,france,recovering/resolving; recovered/resolved
+25444430,Vertebrobasilar stroke; Urinary tract infection; Confusional state; Hyponatraemia,serious,2025-06-17,belgium,recovered/resolved; recovered/resolved; recovered/resolved; not recovered/not resolved/ongoing
+25445448,Cholestasis; Rash maculo-papular,serious,2025-06-17,france,recovering/resolving; recovering/resolving
+25448818,Disorientation; Confusional state; Palpitations; Sedation,serious,2025-06-18,united kingdom,unknown; unknown; unknown; unknown
+25450050,Hypotension; Bradycardia; Renal failure; Toxicity to various agents; Intentional overdose; Suicide attempt; Shock; Somnolence,serious,2025-06-18,france,unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown
+25453501,Intestinal villi atrophy; Intestinal intraepithelial lymphocytes increased; Gastrointestinal disorder; Enterocolitis; Diarrhoea; Weight decreased,serious,2025-06-19,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25453723,Joint swelling,serious,2025-06-19,united kingdom,recovering/resolving
+25453725,Duodenal ulcer,serious,2025-06-19,united kingdom,not recovered/not resolved/ongoing
+25453820,Bradycardia,serious,2025-06-19,united kingdom,recovered/resolved
+25453840,Suicide attempt; Bradycardia; Toxicity to various agents,serious,2025-06-19,poland,unknown; recovering/resolving; recovering/resolving
+25454348,Neuropathy peripheral,serious,2025-06-19,united kingdom,unknown
+25454410,Alanine aminotransferase increased; Pain; Pyrexia; Transaminases increased; Condition aggravated,serious,2025-06-19,italy,recovered/resolved with sequelae; recovered/resolved; recovered/resolved; recovered/resolved with sequelae; recovered/resolved with sequelae
+25454690,Cleft palate; Atrial septal defect; Cardiac hypertrophy; Large for dates baby; Foetal exposure during pregnancy; Cleft palate; Atrial septal defect; Cardiac hypertrophy; Large for dates baby; Foetal exposure during pregnancy; Hypertrophic cardiomyopathy; Cardiac septal hypertrophy,serious,2025-06-19,eu,unknown; recovered/resolved; unknown; unknown; unknown; unknown; recovered/resolved; unknown; unknown; recovered/resolved; unknown; unknown
+25455490,Hypotony of eye; Seizure; Myocardial infarction; Hyporeflexia; Musculoskeletal stiffness; Asthenia; Muscular weakness,serious,2025-06-19,poland,unknown; unknown; unknown; unknown; unknown; unknown; unknown
+25455510,Therapy non-responder,serious,2025-06-19,canada,unknown
+25459553,Pneumonitis; Pneumonitis,serious,2025-06-20,eu,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25459633,Dyslipidaemia,serious,2025-06-20,france,not recovered/not resolved/ongoing
+25459724,Neuroleptic malignant syndrome; Hallucinations; mixed; Hypokalaemia; Serotonin syndrome; Disorientation; Agitation; Cold sweat; Pyrexia; Apraxia; Resting tremor; Intention tremor; Postural tremor; Dysarthria; Chills; Blood creatine phosphokinase increased; Hypernatraemia,serious,2025-06-20,germany,recovered/resolved; recovered/resolved; recovered/resolved; unknown; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown
+25460310,Condition aggravated; Ventricle rupture,serious,2025-06-20,RO,unknown; unknown
+25461380,Febrile bone marrow aplasia; Septic shock,serious,2025-06-20,france,fatal; fatal
+25461442,Spontaneous haematoma; Off label use,serious,2025-06-20,italy,recovered/resolved; recovered/resolved
+25461487,Serotonin syndrome,serious,2025-06-20,france,not recovered/not resolved/ongoing
+25463792,Polyneuropathy,serious,2025-06-21,germany,not recovered/not resolved/ongoing
+25463940,Anaemia; Haemarthrosis; Pain,serious,2025-06-21,eu,recovering/resolving; recovered/resolved; recovered/resolved
+25464187,Premature delivery; Exposure during pregnancy,serious,2025-06-21,SA,unknown; unknown
+25464227,Leriche syndrome; Ischaemic nephropathy; Spleen ischaemia; Peripheral arterial occlusive disease; Ulnar nerve injury; Peripheral artery bypass,serious,2025-06-21,poland,unknown; unknown; unknown; unknown; unknown; unknown
+25464251,Cerebrovascular accident; Disability; Hyperkalaemia; Nervous system disorder; Vomiting; Therapy cessation; Drug dose titration not performed; Product prescribing issue; Cerebrovascular accident; Disability; Hyperkalaemia; Nervous system disorder; Vomiting; Therapy cessation; Drug dose titration not performed; Product prescribing issue,serious,2025-06-21,united kingdom,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25464386,Premature baby; Foetal exposure during pregnancy; Underweight; Respiratory disorder neonatal; Multiple congenital abnormalities; Heart rate decreased; Teratogenicity,serious,2025-06-21,SA,unknown; unknown; unknown; unknown; unknown; unknown; unknown
+25464802,Renal impairment; Neoplasm progression,serious,2025-06-22,spain,unknown; unknown
+25465662,Angioedema; Oedema; Respiratory disorder; Diarrhoea; Angioedema; Oedema; Respiratory disorder; Diarrhoea,serious,2025-06-23,eu,unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown
+25470506,Acute hepatic failure,serious,2025-06-24,france,recovered/resolved
+25474438,Ileus paralytic; Anaemia,serious,2025-06-24,eu,recovered/resolved; recovered/resolved
+25477178,Acute myocardial infarction,serious,2025-06-25,spain,recovered/resolved
+25482289,Skin reaction,serious,2025-06-26,united kingdom,recovering/resolving
+25483112,Asthenia; Cough; Dyspnoea; Muscular weakness; Myositis; Pneumonia; Visual impairment,serious,2025-06-26,sweden,fatal; fatal; fatal; fatal; fatal; fatal; fatal
+25483406,Encephalopathy; Acute kidney injury; Overdose,serious,2025-06-26,france,fatal; fatal; fatal
+25484278,Acute kidney injury; Disorientation; Hypotension,serious,2025-06-26,spain,recovering/resolving; recovered/resolved; recovered/resolved
+25486746,Device related infection; Osteoarthritis; Knee arthroplasty; Anaemia postoperative,serious,2025-06-27,eu,unknown; unknown; unknown; unknown
+25487893,Hyperkalaemia; Drug interaction,serious,2025-06-27,france,unknown; unknown
+25487953,Rash papular; Dyspnoea,serious,2025-06-27,united kingdom,recovered/resolved; recovered/resolved
+25490087,Pain in extremity; Peripheral coldness,serious,2025-06-28,united kingdom,recovered/resolved; recovered/resolved
+25493751,Eye injury,serious,2025-06-30,united kingdom,not recovered/not resolved/ongoing
+25493912,Sinus bradycardia,serious,2025-06-30,spain,recovered/resolved
+25496565,Lip oedema; Tongue oedema; Dysphonia; Dyspnoea,serious,2025-06-30,france,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25496720,Asthenia; Toxicity to various agents,serious,2025-07-01,eu,recovering/resolving; recovering/resolving
+25497099,Renal failure; Drug reaction with eosinophilia and systemic symptoms; Hepatic failure; Eosinophilia; Pyrexia,serious,2025-07-01,eu,unknown; unknown; unknown; unknown; unknown
+25497984,Diarrhoea; Colitis microscopic; Anxiety,serious,2025-07-01,united kingdom,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25497986,Joint swelling,serious,2025-07-01,united kingdom,recovered/resolved
+25497997,Chronic cutaneous lupus erythematosus; Morphoea; Dermatitis psoriasiform; Sinus bradycardia,serious,2025-07-01,eu,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; unknown
+25498826,Anaphylactic reaction,serious,2025-07-01,eu,recovered/resolved
+25499429,Generalised tonic-clonic seizure; Hypomagnesaemia; Supraventricular tachycardia,serious,2025-07-01,eu,unknown; recovered/resolved; recovered/resolved
+25500305,Superinfection; Chronic inflammatory response syndrome; Mouth ulceration; Odynophagia; Pain; Pyrexia; Chronic kidney disease; Mononeuropathy; Off label use,serious,2025-07-01,eu,unknown; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown; not recovered/not resolved/ongoing; unknown
+25502017,Neutropenia; Rash maculo-papular; Pyrexia; Asthenia,serious,2025-07-02,eu,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25502579,Poland^s syndrome; Maternal exposure during pregnancy,serious,2025-07-02,eu,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25502657,Cardiogenic shock,serious,2025-07-02,eu,not recovered/not resolved/ongoing
+25502688,Blood cholesterol increased; Low density lipoprotein increased; Drug intolerance; Blood triglycerides increased; Drug ineffective,serious,2025-07-02,eu,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; unknown; unknown; unknown
+25502988,Blood potassium decreased; Mouth ulceration; Fatigue; Paraesthesia,serious,2025-07-02,united kingdom,recovering/resolving; not recovered/not resolved/ongoing; recovering/resolving; not recovered/not resolved/ongoing
+25503311,Drug ineffective; Therapy change; Product substitution issue,not serious,2025-07-02,united states,unknown; unknown; unknown
+25508155,Superficial vein thrombosis,serious,2025-07-03,eu,recovered/resolved
+25509197,Cholestatic liver injury; Hypothyroidism,serious,2025-07-03,eu,recovered/resolved; recovering/resolving
+25516706,Gastritis,serious,2025-07-04,united kingdom,not recovered/not resolved/ongoing
+25517207,Pneumonia; Fall; Sleep apnoea syndrome; Hallucination; visual; Abnormal dreams; Cognitive disorder; Chills; Constipation; Depressed mood; Dysphagia; General physical health deterioration; Memory impairment; Mobility decreased; Musculoskeletal disorder; Nocturia; Parkinsonism; Pollakiuria; Rapid eye movement sleep behaviour disorder,serious,2025-07-04,eu,not recovered/not resolved/ongoing; unknown; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; unknown; not recovered/not resolved/ongoing; unknown
+25518899,Hip fracture; Fall; Joint arthroplasty; Cataract; Joint injury; Abdominal discomfort; Balance disorder; Pharyngeal swelling; Arthralgia; Arterial thrombosis; Pain; Blood iron decreased,serious,2025-07-04,united kingdom,unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; not recovered/not resolved/ongoing; recovered/resolved
+25520827,Fatigue; Asthenia; Weight increased; Dyspnoea; Neuropathy peripheral; Pain in extremity; Dyspepsia; Arthralgia; Tinnitus; Amnesia; Eye pain,serious,2025-07-05,united kingdom,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25520863,Presyncope; Bradycardia,serious,2025-07-05,eu,recovered/resolved; recovered/resolved
+25521160,Gastrointestinal haemorrhage; Drug interaction,serious,2025-07-05,eu,recovered/resolved; recovered/resolved
+25521499,Urticaria papular,serious,2025-07-06,eu,recovered/resolved
+25521504,Mucosal inflammation; Malignant neoplasm progression,serious,2025-07-06,eu,not recovered/not resolved/ongoing; unknown
+25521507,Epilepsy; Product administration error,serious,2025-07-06,eu,recovered/resolved; recovered/resolved
+25523170,Urinary retention,serious,2025-07-07,united kingdom,recovered/resolved
+25523210,Respiratory failure,serious,2025-07-07,eu,fatal
+25523238,Vasculitis,serious,2025-07-07,united kingdom,not recovered/not resolved/ongoing
+25523341,Toxicity to various agents,serious,2025-07-07,united kingdom,recovered/resolved
+25528355,Polyneuropathy; Metastases to liver; Arteriosclerosis coronary artery; Hypomagnesaemia; Therapy partial responder,serious,2025-07-08,eu,unknown; unknown; unknown; unknown; unknown
+25528383,Ejection fraction decreased,serious,2025-07-08,eu,not recovered/not resolved/ongoing
+25528810,Encephalitis; Polyneuropathy; Malignant neoplasm progression; Atrial fibrillation; Hypokalaemia; Immune-mediated lung disease; Aphasia; Disorientation; Dyspnoea; Mucosal inflammation; Osteolysis,serious,2025-07-08,eu,recovered/resolved; not recovered/not resolved/ongoing; unknown; recovered/resolved; recovered/resolved; recovered/resolved; unknown; unknown; recovered/resolved; recovered/resolved; unknown
+25531830,Inappropriate antidiuretic hormone secretion,serious,2025-07-09,eu,recovering/resolving
+25532154,Wrong patient,serious,2025-07-09,eu,fatal
+25532201,Psoriasis,serious,2025-07-09,united kingdom,not recovered/not resolved/ongoing
+25532382,Calciphylaxis; Pain of skin; Skin lesion; Skin ulcer; Skin necrosis; Erythema; Cutaneous calcification; Renal impairment; Superinfection bacterial; Sepsis; Off label use,serious,2025-07-09,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown
+25533151,Acquired haemophilia,serious,2025-07-09,eu,recovered/resolved
+25533545,Autoimmune myositis,serious,2025-07-09,eu,recovered/resolved
+25533807,Peyronie^s disease; Medication error,serious,2025-07-09,united kingdom,unknown; unknown
+25534452,Atrial fibrillation; Anxiety; Fatigue; Dizziness,serious,2025-07-09,united kingdom,recovered/resolved; recovering/resolving; recovering/resolving; recovering/resolving
+25539035,Drug ineffective; Asthenia; Somnolence; Drug interaction; Medication error,serious,2025-07-10,eu,unknown; unknown; unknown; unknown; unknown
+25539068,Mouth swelling,serious,2025-07-10,united kingdom,recovered/resolved
+25539296,Hyperbilirubinaemia,serious,2025-07-10,eu,not recovered/not resolved/ongoing
+25541512,Pain in extremity; Oedema peripheral; Abdominal distension,serious,2025-07-11,united kingdom,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25542374,Bradycardia; Atrioventricular block,serious,2025-07-11,eu,recovered/resolved; recovered/resolved
+25542615,Blood thyroid stimulating hormone decreased,serious,2025-07-11,eu,recovered/resolved with sequelae
+25542675,Vaginal haemorrhage; Dizziness,serious,2025-07-11,united kingdom,recovered/resolved; recovered/resolved
+25543687,Hyperbilirubinaemia; Condition aggravated,serious,2025-07-11,eu,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25546158,Malignant neoplasm progression; Syncope; Blister; Toxicity to various agents; Off label use; Product dose omission issue; Product distribution issue,serious,2025-07-13,united kingdom,unknown; recovered/resolved; recovered/resolved; unknown; unknown; unknown; unknown
+25547806,Hepatic cytolysis,serious,2025-07-14,eu,not recovered/not resolved/ongoing
+25548024,Atrioventricular block,serious,2025-07-14,eu,recovering/resolving
+25552003,Vomiting; Malaise,serious,2025-07-14,united kingdom,recovered/resolved; unknown
+25552485,High density lipoprotein decreased; Hypercholesterolaemia; Stomatocytes present; Red blood cell abnormality; Drug interaction,serious,2025-07-15,eu,recovered/resolved; unknown; recovered/resolved; recovered/resolved; recovered/resolved
+25552852,Acute generalised exanthematous pustulosis,serious,2025-07-15,eu,recovered/resolved
+25553656,Acute myocardial infarction; Arteriospasm coronary; Atrial fibrillation; Left ventricular dysfunction; Ventricular arrhythmia; Cardiac arrest; Akinesia; Cardiac failure; Ventricular tachycardia; Myocarditis; Arrhythmia; Drug ineffective; Chest pain; Blood pressure increased,serious,2025-07-15,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown
+25553731,Febrile bone marrow aplasia; Septic shock; Cardiac failure acute; Acute kidney injury; Drug reaction with eosinophilia and systemic symptoms; Medication error; Drug monitoring procedure not performed,serious,2025-07-15,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25553978,Gastrointestinal haemorrhage,serious,2025-07-15,eu,recovered/resolved
+25563974,Pancytopenia; Leukopenia; Anaemia; Thrombocytosis; Fatigue; Diarrhoea,serious,2025-07-16,eu,recovering/resolving; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; recovered/resolved
+25564765,Sinus bradycardia,serious,2025-07-16,united kingdom,recovered/resolved
+25565161,Cerebellar syndrome; Generalised tonic-clonic seizure; Hypokalaemia; Hypomagnesaemia; Supraventricular tachycardia; Sleep disorder; Tetany,serious,2025-07-16,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25565299,Mycobacterial infection; Cytopenia; Sepsis; Pancytopenia; Immune reconstitution inflammatory syndrome; Paradoxical drug reaction; Drug withdrawal syndrome; Mycobacterial infection; Cytopenia,serious,2025-07-16,eu,recovered/resolved; recovered/resolved; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovered/resolved; recovered/resolved
+25565564,Drug interaction; Myalgia; Malaise,serious,2025-07-16,eu,unknown; unknown; unknown
+25570132,Aura,serious,2025-07-17,united kingdom,recovered/resolved
+25570254,Macroglossia; Dysphonia; Dyspnoea,serious,2025-07-17,eu,recovered/resolved; recovered/resolved; recovered/resolved
+25570823,Subarachnoid haemorrhage,serious,2025-07-17,united kingdom,recovering/resolving
+25571526,Gastrointestinal tract mucosal pigmentation,serious,2025-07-17,australia,unknown
+25571733,Acute kidney injury; Abdominal pain; Diarrhoea; C-reactive protein increased,serious,2025-07-17,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25571836,Hepatotoxicity; Hepatotoxicity,serious,2025-07-17,eu,recovered/resolved; recovered/resolved
+25575675,Suicidal ideation,serious,2025-07-18,united kingdom,recovered/resolved
+25575856,Syncope; Bradycardia; Wrong patient received product; Syncope; Bradycardia; Wrong patient received product,serious,2025-07-18,eu,unknown; unknown; recovered/resolved; unknown; unknown; recovered/resolved
+25576229,Rash pruritic; Oropharyngeal discomfort; Oedema peripheral,serious,2025-07-18,eu,recovered/resolved; recovered/resolved; recovered/resolved
+25576857,Polyneuropathy; Condition aggravated; Glomerular filtration rate decreased; Diarrhoea,serious,2025-07-18,eu,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; recovered/resolved; recovered/resolved
+25581884,Alopecia,serious,2025-07-19,united kingdom,not recovered/not resolved/ongoing
+25581942,Death; Toxic epidermal necrolysis,serious,2025-07-19,eu,fatal; unknown
+25582038,Bradycardia; Syncope,serious,2025-07-19,eu,recovered/resolved; recovering/resolving
+25582293,Muscle spasms,serious,2025-07-20,united kingdom,recovered/resolved
+25582496,Toxic epidermal necrolysis; Stevens-Johnson syndrome; Septic shock; Skin reaction,serious,2025-07-20,eu,fatal; fatal; fatal; unknown
+25584646,Drug ineffective,serious,2025-07-21,united kingdom,recovered/resolved
+25585570,Cardiac failure; Ejection fraction decreased; Condition aggravated,serious,2025-07-21,eu,recovering/resolving; recovering/resolving; recovering/resolving
+25588310,Acute kidney injury; Abdominal pain; Diarrhoea; C-reactive protein increased; Intentional product use issue; Off label use,serious,2025-07-22,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25588314,Bradycardia; Hypotension; Product administration error; Wrong patient received product,serious,2025-07-22,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25588869,Syncope,serious,2025-07-22,eu,recovered/resolved
+25589993,Hypoxia; Melaena; Nausea; Pyrexia; Diarrhoea,serious,2025-07-22,eu,recovered/resolved; recovered/resolved; recovered/resolved with sequelae; recovered/resolved; recovered/resolved
+25595247,Raynaud^s phenomenon,serious,2025-07-23,eu,recovering/resolving
+25595339,Ischaemic stroke,serious,2025-07-23,eu,not recovered/not resolved/ongoing
+25595841,Atrioventricular block complete; Syncope,serious,2025-07-23,eu,recovered/resolved; recovered/resolved
+25595958,Hepatotoxicity,serious,2025-07-23,eu,recovering/resolving
+25595977,Atrioventricular block,serious,2025-07-23,united kingdom,recovered/resolved
+25599214,Gastric ulcer; Melaena; Haemorrhage; Malaise; Labelled drug-drug interaction medication error,serious,2025-07-24,eu,unknown; unknown; unknown; unknown; unknown
+25599366,Type 2 diabetes mellitus; Weight decreased; Idiopathic interstitial pneumonia; Hepatitis acute,serious,2025-07-24,eu,unknown; unknown; recovering/resolving; recovered/resolved
+25604532,Tubulointerstitial nephritis,serious,2025-07-25,eu,recovered/resolved
+25608501,Raynaud^s phenomenon; Skin necrosis; Pain in extremity; Paraesthesia; Oedema peripheral; Pallor; Cyanosis; Dry skin; Condition aggravated; Carpal tunnel syndrome; Arthralgia; Skin ulcer; Erythema,serious,2025-07-26,eu,recovered/resolved; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving
+25611114,Syncope; Adverse drug reaction,serious,2025-07-28,eu,recovering/resolving; recovering/resolving
+25611176,Musculoskeletal stiffness; Nightmare; Peripheral swelling,serious,2025-07-28,united kingdom,recovered/resolved; recovered/resolved; recovered/resolved
+25615880,Dehydration; Hypotension; Hyponatraemia,serious,2025-07-29,eu,recovering/resolving; recovering/resolving; recovering/resolving
+25615980,Stevens-Johnson syndrome; Toxic epidermal necrolysis; Rash papular; Mouth ulceration; Genital ulceration,serious,2025-07-29,united kingdom,fatal; not recovered/not resolved/ongoing; unknown; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25616798,Rhabdomyolysis; Cholestasis; Hepatic cytolysis,serious,2025-07-29,eu,recovered/resolved; recovering/resolving; recovered/resolved
+25616836,Basal cell carcinoma,serious,2025-07-29,eu,not recovered/not resolved/ongoing
+25616903,Acute kidney injury; Abdominal pain; Diarrhoea; Intentional product use issue; Off label use; C-reactive protein increased,serious,2025-07-29,eu,recovered/resolved; recovered/resolved; recovered/resolved; unknown; unknown; recovered/resolved
+25616932,Eyelid oedema,serious,2025-07-29,eu,recovered/resolved
+25620389,Cardio-respiratory arrest,serious,2025-07-30,eu,fatal
+25620624,Melaena; Rash; Herpes zoster; Polyp; Off label use,serious,2025-07-30,eu,unknown; recovered/resolved; recovered/resolved; unknown; unknown
+25620719,Suicide attempt; Hypotension; Toxicity to various agents; Alcohol interaction,serious,2025-07-30,eu,unknown; recovering/resolving; recovering/resolving; recovering/resolving
+25621964,Agranulocytosis,serious,2025-07-30,eu,recovered/resolved
+25622114,Cardiogenic shock,serious,2025-07-30,eu,fatal
+25625581,Pulmonary embolism; Accidental overdose; Sedation; Mobility decreased; Device use error,serious,2025-07-31,united kingdom,fatal; unknown; unknown; unknown; unknown
+25626610,Drug ineffective,serious,2025-07-31,united kingdom,unknown
+25626868,Urinary tract infection; Therapeutic product effect increased; Glycosuria; Drug interaction; Urinary tract infection; Therapeutic product effect increased; Glycosuria; Drug interaction,serious,2025-07-31,eu,unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown
+25627510,Acute myocardial infarction; Product administration error; Wrong patient; Wrong product administered,serious,2025-07-31,eu,fatal; fatal; fatal; fatal
+25631192,Muscle spasticity; Neuropathy peripheral; Fatigue; Sexual dysfunction; Constipation; Brain fog; Tendonitis; Neurogenic bladder; Polyneuropathy; Hypersensitivity; Vertigo; Small fibre neuropathy; Stiff leg syndrome; Muscle atrophy; Taste disorder; Anxiety; Neurogenic bowel; Myoclonus; Muscular weakness; Paralysis; Medication error,serious,2025-08-01,united kingdom,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; recovering/resolving; unknown
+25635934,Hypertriglyceridaemia; Cough,serious,2025-08-03,eu,recovered/resolved; unknown
+25637229,Decreased appetite; Hypotension; Nausea,serious,2025-08-04,united kingdom,recovered/resolved; recovered/resolved; recovered/resolved
+25638178,Hyperglycaemia,serious,2025-08-04,united kingdom,recovered/resolved
+25638316,Vision blurred; Muscle rigidity,serious,2025-08-04,united kingdom,not recovered/not resolved/ongoing; recovered/resolved
+25642621,Arthralgia; Myalgia; Fatigue; Brain fog; Depressed level of consciousness; Memory impairment; Pain in extremity; Tendonitis,serious,2025-08-05,united kingdom,recovered/resolved with sequelae; recovered/resolved; recovered/resolved; recovered/resolved; recovering/resolving; not recovered/not resolved/ongoing; recovered/resolved; unknown
+25642687,Tremor; Balance disorder; Feeling abnormal,serious,2025-08-05,united kingdom,unknown; recovered/resolved; unknown
+25642951,Diarrhoea,serious,2025-08-05,united kingdom,not recovered/not resolved/ongoing
+25643008,Adverse event; Epistaxis; Pruritus; Alopecia; White blood cell count decreased,serious,2025-08-05,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25643903,Therapy non-responder,serious,2025-08-05,eu,unknown
+25643954,Pancytopenia; Tongue discolouration; Tooth discolouration,serious,2025-08-05,eu,unknown; recovering/resolving; recovering/resolving
+25644154,Epistaxis; Product prescribing issue,serious,2025-08-05,united kingdom,unknown; unknown
+25647220,BRASH syndrome; Hyperkalaemia; Bradycardia; Gastrointestinal haemorrhage; Toxicity to various agents; Condition aggravated; Renal failure; Haemoglobin decreased; Acute kidney injury; Melaena; Fatigue; Dyspnoea; Hypotension; Pallor; Blood creatinine increased; Glomerular filtration rate decreased; Blood urea increased,serious,2025-08-06,eu,recovered/resolved; unknown; unknown; recovered/resolved; unknown; unknown; unknown; recovered/resolved; recovered/resolved; recovered/resolved; unknown; unknown; unknown; unknown; recovering/resolving; recovering/resolving; recovering/resolving
+25647682,Cardiogenic shock; Distributive shock; Altered state of consciousness; Multiple organ dysfunction syndrome; Respiratory failure; Acute kidney injury; Hypoxia; Liver injury; Electrocardiogram QT prolonged; Hepatic function abnormal; Renal impairment; Hypotension; Bradycardia; Asthenia; Intentional overdose; Toxicity to various agents; Drug ineffective; Depressed level of consciousness; Overdose,serious,2025-08-06,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown; unknown; recovered/resolved
+25649473,Hypothyroidism; Abnormal weight gain; Blood glucose increased; Dizziness; Dyspnoea,serious,2025-08-06,united kingdom,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; recovered/resolved with sequelae; recovered/resolved with sequelae
+25654415,Hyperkalaemia; Acute kidney injury; Hypoglycaemia; Metabolic acidosis,serious,2025-08-07,eu,unknown; unknown; unknown; unknown
+25654484,Acute kidney injury; Bradycardia; Fall,serious,2025-08-07,eu,recovered/resolved; recovered/resolved; recovered/resolved
+25658366,Anal fissure,serious,2025-08-08,united kingdom,not recovered/not resolved/ongoing
+25658721,Joint swelling,serious,2025-08-08,united kingdom,recovering/resolving
+25658941,Lip oedema,serious,2025-08-08,eu,recovering/resolving
+25658980,Bradycardia; Psychomotor skills impaired; Hypotension; Toxicity to various agents,serious,2025-08-08,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25669701,Renal impairment; Hyperkalaemia,serious,2025-08-12,eu,unknown; unknown
+25674938,Acute kidney injury,serious,2025-08-13,eu,recovered/resolved
+25678941,Transaminases increased; Drug interaction,serious,2025-08-14,eu,recovered/resolved; recovered/resolved
+25679791,Cardiac arrest; Brain injury; Overdose,serious,2025-08-14,united kingdom,recovered/resolved; recovered/resolved; recovered/resolved
+25679800,Bradyarrhythmia,serious,2025-08-14,eu,recovered/resolved
+25684646,Epistaxis,serious,2025-08-15,united kingdom,not recovered/not resolved/ongoing
+25684730,Hyperkalaemia; Acute kidney injury; Poisoning deliberate; Metabolic acidosis,serious,2025-08-15,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25686817,Atrioventricular block; Asthenia; Atrioventricular block; Asthenia,serious,2025-08-16,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25686979,Hypotension; Vertigo; Tachycardia; Fatigue; Chest pain; Erythema; Contusion; Peripheral swelling; Pain; Arteriosclerosis; Cardiomegaly; Arterial occlusive disease,serious,2025-08-16,eu,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; recovering/resolving; recovering/resolving; unknown; unknown; unknown
+25686995,Hypospadias; Foetal exposure during pregnancy,serious,2025-08-16,eu,not recovered/not resolved/ongoing; unknown
+25687004,Drug ineffective,serious,2025-08-16,eu,unknown
+25687520,Drug ineffective,serious,2025-08-17,eu,unknown
+25687522,Dizziness; Discomfort; Drug ineffective,serious,2025-08-17,eu,recovered/resolved; recovered/resolved; recovering/resolving
+25687523,Pharyngeal paraesthesia; Paraesthesia oral,serious,2025-08-17,united kingdom,recovered/resolved; unknown
+25688713,Swollen tongue; Asphyxia; Drug hypersensitivity,serious,2025-08-18,eu,recovered/resolved; recovered/resolved; recovered/resolved
+25689422,Dermatitis bullous,serious,2025-08-18,eu,recovering/resolving
+25698103,Hypomagnesaemia,serious,2025-08-19,united kingdom,recovered/resolved
+25698371,Hyponatraemia; Cough,serious,2025-08-19,united kingdom,recovered/resolved with sequelae; unknown
+25698586,Gastrointestinal haemorrhage; Drug interaction; Coagulation factor deficiency,serious,2025-08-19,eu,recovered/resolved; recovered/resolved; recovered/resolved
+25704866,Bradycardia; Hyponatraemia; Melaena; Acute kidney injury,serious,2025-08-20,eu,recovering/resolving; recovering/resolving; recovered/resolved; recovered/resolved
+25705220,Atrioventricular block; Bradycardia,serious,2025-08-20,united kingdom,recovered/resolved; recovered/resolved
+25709907,Acute kidney injury; Chronic kidney disease; Gastrointestinal disorder; Hypotension; Weight decreased; Drug ineffective,serious,2025-08-21,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown
+25715605,Sepsis; Pancytopenia,serious,2025-08-22,eu,fatal; fatal
+25718300,Dyspnoea; Heart rate irregular,serious,2025-08-23,united kingdom,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25721209,Hypotension,serious,2025-08-25,eu,recovered/resolved
+25721285,Drug ineffective,serious,2025-08-25,eu,unknown
+25722723,Toxic skin eruption; Eye infection gonococcal; Rash macular; Rash; Conjunctivitis; Cheilitis; Urethritis; Skin exfoliation,serious,2025-08-25,eu,recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovered/resolved; recovered/resolved; recovered/resolved; unknown
+25724308,Myelitis; Condition aggravated; Insomnia; Tremor; Drug ineffective,serious,2025-08-26,eu,recovering/resolving; recovering/resolving; recovering/resolving; recovered/resolved; unknown
+25724320,Medication error; Haematoma; Anticholinergic effect; Patient elopement; Fall; Confusional state; Dizziness; Daydreaming; Drug interaction; Drug ineffective; Medication error; Haematoma; Anticholinergic effect; Patient elopement; Fall; Confusional state; Dizziness; Daydreaming; Disturbance in attention; Drug interaction; Drug ineffective,serious,2025-08-26,eu,unknown; unknown; unknown; unknown; unknown; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown; unknown; unknown; recovered/resolved; recovered/resolved; unknown; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown
+25724984,Discomfort; Dizziness; Drug ineffective,serious,2025-08-26,eu,recovered/resolved; recovered/resolved; recovering/resolving
+25725402,Hiccups,serious,2025-08-26,united kingdom,not recovered/not resolved/ongoing
+25733394,Bradycardia; Confusional state; Hallucination; Lethargy,serious,2025-08-28,united kingdom,recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving
+25733972,Haematoma,serious,2025-08-28,eu,not recovered/not resolved/ongoing
+25734619,Headache; Dyspnoea; Cough; Fatigue; Balance disorder; Diarrhoea; Hyperhidrosis,serious,2025-08-28,united kingdom,recovered/resolved; recovering/resolving; recovering/resolving; recovering/resolving; recovered/resolved; recovered/resolved; recovering/resolving
+25734623,Dyspnoea,serious,2025-08-28,united kingdom,recovered/resolved
+25734654,Cardiovascular disorder; Acute kidney injury; Hyperkalaemia; Dyspnoea; Hypotension,serious,2025-08-28,eu,unknown; unknown; unknown; recovering/resolving; unknown
+25734921,Hepatic cytolysis; Dyskinesia,serious,2025-08-28,eu,recovering/resolving; recovered/resolved
+25735161,Dizziness; Gastrooesophageal reflux disease; Injection site erythema; Dry mouth; Depressed mood; Abdominal pain upper; Hyperhidrosis; Headache; Decreased appetite; Apathy; Hiatus hernia; Dizziness; Gastrooesophageal reflux disease; Injection site erythema; Dry mouth; Depressed mood; Abdominal pain upper; Hyperhidrosis; Headache; Decreased appetite; Apathy; Hiatus hernia,serious,2025-08-28,eu,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; unknown; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; unknown
+25738427,Agranulocytosis,serious,2025-08-29,eu,recovered/resolved
+25738433,Condition aggravated; Hypoprothrombinaemia,serious,2025-08-29,eu,recovered/resolved; recovered/resolved
+25739941,Pericardial effusion; Mitral valve incompetence; Myocarditis; Pericarditis; Drug ineffective; Weight increased,serious,2025-08-29,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovering/resolving; recovered/resolved; unknown
+25740041,Progressive multifocal leukoencephalopathy; Encephalitis,serious,2025-08-29,eu,fatal; not recovered/not resolved/ongoing
+25740087,Joint swelling; Peripheral swelling,serious,2025-08-29,united kingdom,unknown; recovered/resolved
+25744485,Lip swelling,serious,2025-09-01,united kingdom,recovered/resolved
+25744500,Acute generalised exanthematous pustulosis,serious,2025-09-01,united kingdom,recovered/resolved
+25745093,Spontaneous haematoma,serious,2025-09-01,eu,recovering/resolving
+25745094,Atrioventricular block first degree,serious,2025-09-01,united kingdom,unknown
+25745112,Epidural lipomatosis,serious,2025-09-01,eu,not recovered/not resolved/ongoing
+25745734,Hypomagnesaemia,serious,2025-09-01,united kingdom,recovered/resolved
+25745939,Deafness; Palpitations; Heart rate abnormal; Tinnitus; Autonomic nervous system imbalance; Blood pressure decreased,serious,2025-09-01,eu,not recovered/not resolved/ongoing; recovered/resolved; recovered/resolved; not recovered/not resolved/ongoing; recovered/resolved; recovered/resolved
+25745996,Fall,serious,2025-09-01,eu,fatal
+25749000,Medication error; Haematoma; Anticholinergic effect; Patient elopement; Fall; Confusional state; Dizziness; Daydreaming; Disturbance in attention; Drug interaction; Drug ineffective,serious,2025-09-02,eu,unknown; unknown; recovered/resolved; recovered/resolved; unknown; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown
+25749459,Pancytopenia; Febrile neutropenia; Pneumonitis; Intestinal perforation,serious,2025-09-02,eu,fatal; fatal; fatal; fatal
+25749606,Angina unstable; Apnoea; Arthrodesis; Loss of personal independence in daily activities; Respiratory disorder; Articular disc disorder; Ill-defined disorder; Emphysema; Breath sounds abnormal; Back pain; Neck pain; Hyporeflexia; Arthralgia; Chest pain; Spinal pain; Fatigue; Obstructive sleep apnoea syndrome; Angina unstable; Apnoea; Arthrodesis; Loss of personal independence in daily activities; Respiratory disorder; Articular disc disorder; Ill-defined disorder; Emphysema; Breath sounds abnormal; Back pain; Neck pain; Hyporeflexia; Arthralgia; Chest pain; Spinal pain; Fatigue; Obstructive sleep apnoea syndrome; Arteritis,serious,2025-09-02,eu,unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown
+25750061,Arteriospasm coronary,serious,2025-09-02,eu,recovered/resolved
+25750372,Myalgia; Joint swelling; Confusional state; Hyperhidrosis; Burning sensation,serious,2025-09-02,united kingdom,unknown; unknown; unknown; recovered/resolved; unknown
+25753756,Multiple drug therapy; Acute kidney injury; Hyperkalaemia; Renal impairment,serious,2025-09-03,eu,recovering/resolving; recovered/resolved; recovered/resolved; recovered/resolved
+25754449,Hepatic function abnormal,serious,2025-09-03,united kingdom,recovering/resolving
+25754453,Interstitial lung disease,serious,2025-09-03,united kingdom,unknown
+25754545,Haemorrhage; Distributive shock,serious,2025-09-03,eu,recovering/resolving; recovering/resolving
+25773137,Myocarditis; Drug interaction; Tachycardia,serious,2025-09-08,canada,recovered/resolved; unknown; unknown
+25776917,Dilated cardiomyopathy,serious,2025-09-09,eu,unknown
+25784665,Acute kidney injury; Haemofiltration; Tubulointerstitial nephritis,serious,2025-09-10,canada,recovered/resolved; recovered/resolved; recovered/resolved
+25784897,COVID-19; Throat irritation; Cough; Fatigue; Pharyngeal paraesthesia; Pneumonia; Pyrexia; Off label use; Circumstance or information capable of leading to medication error,serious,2025-09-10,canada,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25785032,Pruritus; Skin exfoliation; Skin reaction,serious,2025-09-10,canada,recovered/resolved; recovered/resolved; recovered/resolved
+25785041,Cholestatic liver injury; Eosinophilia,serious,2025-09-10,eu,recovered/resolved; recovered/resolved
+25785294,Plasma cell myeloma,serious,2025-09-10,eu,unknown
+25785418,Epidural lipomatosis,serious,2025-09-10,eu,not recovered/not resolved/ongoing
+25789067,Food allergy; Arthralgia; Arthritis,serious,2025-09-11,canada,unknown; unknown; unknown
+25789513,Throat irritation; COVID-19; Circumstance or information capable of leading to medication error; Cough; Fatigue; Pharyngeal paraesthesia; Pneumonia; Pyrexia; Off label use,serious,2025-09-11,canada,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25789916,Acute kidney injury,serious,2025-09-11,eu,recovered/resolved
+25789952,Dyspnoea; Drug ineffective,serious,2025-09-11,eu,recovered/resolved; recovered/resolved
+25790552,Dermatitis atopic; Drug eruption,serious,2025-09-11,canada,recovering/resolving; recovering/resolving
+25798718,Bradycardia; Conduction disorder; Condition aggravated,serious,2025-09-13,eu,recovered/resolved; recovered/resolved; recovered/resolved
+25798751,Pneumocystis jirovecii pneumonia; Acute respiratory distress syndrome,serious,2025-09-13,eu,fatal; fatal
+25798821,Hypothyroidism; Condition aggravated,serious,2025-09-13,eu,recovering/resolving; recovering/resolving
+25799020,Self-injurious ideation; Anxiety,serious,2025-09-13,united kingdom,recovering/resolving; recovering/resolving
+25799135,Drug ineffective; Dyspnoea; Atrioventricular block complete; Hypotension; Anaemia; Off label use,serious,2025-09-13,eu,unknown; unknown; unknown; unknown; unknown; unknown
+25799610,Orthostatic hypotension; Fall; Malaise; Drug interaction,serious,2025-09-14,eu,recovered/resolved with sequelae; recovered/resolved with sequelae; recovered/resolved with sequelae; not recovered/not resolved/ongoing
+25799644,Gout,serious,2025-09-14,united kingdom,unknown
+25801607,Pelvic pain; Vomiting,serious,2025-09-15,eu,unknown; unknown
+25801745,Seizure; Metabolic acidosis,serious,2025-09-15,canada,recovering/resolving; recovering/resolving
+25801815,Gingival hypoplasia; Gingival hypertrophy,serious,2025-09-15,united kingdom,unknown; unknown
+25802218,Hypokalaemia,serious,2025-09-15,united kingdom,unknown
+25805062,Renal impairment; Hypotension; Drug intolerance,serious,2025-09-16,eu,recovering/resolving; recovered/resolved; recovering/resolving
+25805267,Pneumonitis,serious,2025-09-16,united kingdom,fatal
+25805853,Hospitalisation; Fall; Tooth loss,serious,2025-09-16,eu,unknown; unknown; unknown
+25807053,Hypotension; Malaise; Potentiating drug interaction,serious,2025-09-16,eu,not recovered/not resolved/ongoing; recovered/resolved; recovered/resolved
+25815498,Death; Coma scale abnormal; Hypokalaemia; Confusional state,serious,2025-09-18,eu,fatal; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25815504,Somnolence; Dry mouth; Dysarthria; Confusional state,serious,2025-09-18,united kingdom,not recovered/not resolved/ongoing; recovered/resolved; recovered/resolved; recovered/resolved
+25816331,Confusional state,serious,2025-09-18,united kingdom,not recovered/not resolved/ongoing
+25816737,Oral lichenoid reaction; Glossitis; Mouth ulceration,serious,2025-09-18,united kingdom,recovered/resolved; unknown; unknown
+25817340,Acute kidney injury; Pneumonia; Neurogenic bladder; Tooth disorder; Off label use,serious,2025-09-18,eu,unknown; unknown; unknown; unknown; unknown
+25817510,Dyspnoea; Anaemia,serious,2025-09-18,eu,fatal; recovering/resolving
+25817526,Respiratory failure; Hypercapnia; Chronic inflammatory demyelinating polyradiculoneuropathy; Infection; Pneumonia aspiration; Somnolence; Epilepsy; Malaise; Fall; Delirium; Neurological decompensation; Drug ineffective; Encephalopathy,serious,2025-09-18,eu,fatal; fatal; not recovered/not resolved/ongoing; unknown; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; unknown; unknown
+25818402,Hyponatraemia; Dizziness,serious,2025-09-18,eu,recovered/resolved; recovered/resolved
+25818451,Angina pectoris,serious,2025-09-18,eu,recovered/resolved
+25820563,Hypertension; Product size issue,serious,2025-09-19,eu,unknown; unknown
+25821892,Blood loss anaemia neonatal,serious,2025-09-19,canada,recovered/resolved
+25826878,Pneumonitis; Pneumonia; Respiratory failure,serious,2025-09-20,united kingdom,fatal; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25829019,Hypotension; Wrong patient received product; Wrong drug; Hypotension; Wrong patient received product; Wrong drug,serious,2025-09-22,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25829287,Neurological symptom,serious,2025-09-22,united kingdom,recovered/resolved
+25829610,Contusion; Dyspnoea exertional; Presyncope; Swelling; Tenderness,serious,2025-09-22,canada,recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving
+25829806,Thrombosis; Haematuria,serious,2025-09-22,canada,recovered/resolved; recovered/resolved
+25829975,Rash; Oral mucosa erosion; Lip erosion,serious,2025-09-22,eu,recovering/resolving; recovering/resolving; recovering/resolving
+25830841,Arthralgia; Nightmare,serious,2025-09-22,united kingdom,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25831123,Cerebral haematoma,serious,2025-09-22,eu,recovered/resolved with sequelae
+25835995,Inappropriate antidiuretic hormone secretion; Hyponatraemia; Chest pain; Pulmonary mass; Paraneoplastic syndrome; Dry mouth,serious,2025-09-23,eu,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; unknown; unknown; unknown; unknown
+25839297,Drug ineffective,serious,2025-09-24,indonesia,unknown
+25839565,Gastrointestinal haemorrhage; Oesophageal intramural haematoma; Upper gastrointestinal haemorrhage,serious,2025-09-24,united kingdom,unknown; recovered/resolved; recovered/resolved
+25847005,Seizure; Coma scale abnormal; Cyanosis; Postictal state; Endotracheal intubation,serious,2025-09-25,canada,recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving
+25852510,Hepatitis acute,serious,2025-09-26,eu,recovered/resolved
+25857209,Chest pain; Angina pectoris; Paraesthesia; Dyspnoea,serious,2025-09-29,united kingdom,not recovered/not resolved/ongoing; unknown; unknown; unknown
+25857694,Pericardial effusion; Pulmonary embolism,serious,2025-09-29,canada,fatal; fatal
+25857706,Cardiogenic shock; Hyperkalaemia; Bradycardia,serious,2025-09-29,eu,recovered/resolved; recovered/resolved; recovered/resolved
+25858087,Acute kidney injury; Distributive shock; Diarrhoea,serious,2025-09-29,eu,recovered/resolved; recovered/resolved; recovering/resolving
+25858101,Myocardial ischaemia; Carotid artery occlusion; Drug ineffective; Myocardial ischaemia; Carotid artery occlusion; Drug ineffective,serious,2025-09-29,eu,unknown; unknown; recovering/resolving; unknown; unknown; recovering/resolving
+25862410,Aortic arteriosclerosis; Hepatic cancer stage IV; Hepatic cirrhosis; Hepatic steatosis; Malignant neoplasm progression; Portal hypertension; Metastases to spine,serious,2025-09-30,canada,unknown; unknown; unknown; unknown; unknown; unknown; unknown
+25862611,Colitis microscopic,serious,2025-09-30,eu,not recovered/not resolved/ongoing
+25867406,Pruritus; Rash,serious,2025-10-01,united kingdom,unknown; recovered/resolved
+25868162,Acute kidney injury,serious,2025-10-01,united kingdom,recovered/resolved
+25872465,Wheezing; Aphonia; Arthralgia; Body temperature decreased; Cough; Drug hypersensitivity; Ear infection; Hypoventilation; Limb discomfort; Middle ear effusion; Nasopharyngitis; Pneumonia; Productive cough; Rash; Sinusitis; Tendonitis; Tissue injury; Weight decreased; Road traffic accident; Off label use; Accident; Product use issue; Wrong technique in product usage process,serious,2025-10-02,canada,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25872501,Toxic encephalopathy; Accidental overdose,serious,2025-10-02,eu,recovered/resolved; recovered/resolved
+25872586,Pancreatitis necrotising,serious,2025-10-02,eu,recovering/resolving
+25872668,Conjunctival irritation,serious,2025-10-02,eu,recovered/resolved
+25875603,Thrombosis mesenteric vessel; Product communication issue; Product administration error,serious,2025-10-03,eu,recovered/resolved; recovered/resolved; recovered/resolved
+25877069,Hypotension; Ulcer haemorrhage,serious,2025-10-03,eu,recovering/resolving; recovering/resolving
+25880211,Behaviour disorder; Irritability; Anger; Impatience; Tearfulness; Apathy; Social avoidant behaviour,serious,2025-10-04,united kingdom,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25880636,Migraine with aura,serious,2025-10-04,united kingdom,not recovered/not resolved/ongoing
+25883655,Foetal growth restriction; Premature baby; Maternal exposure during pregnancy,serious,2025-10-06,eu,recovered/resolved; recovered/resolved; recovered/resolved
+25883849,Diarrhoea haemorrhagic,serious,2025-10-06,united kingdom,not recovered/not resolved/ongoing
+25883946,Hepatitis cholestatic; Hyperbilirubinaemia,serious,2025-10-06,eu,recovered/resolved; recovered/resolved
+25884142,Presyncope; Hypotension; Bradycardia,serious,2025-10-06,eu,unknown; unknown; unknown
+25884306,Haematuria,serious,2025-10-06,united kingdom,unknown
+25884439,Atrial fibrillation; Vomiting; Oral candidiasis; Constipation; Alopecia; White blood cell count decreased,serious,2025-10-06,eu,recovered/resolved; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; recovered/resolved; recovered/resolved; recovered/resolved
+25884461,Euglycaemic diabetic ketoacidosis,serious,2025-10-06,eu,recovered/resolved
+25888115,Aggression,serious,2025-10-07,united kingdom,recovered/resolved
+25888753,Pancytopenia,serious,2025-10-07,eu,recovered/resolved
+25888756,Rhabdomyolysis; Lung disorder,serious,2025-10-07,eu,recovered/resolved; recovered/resolved
+25889670,Medication error; Toxicity to various agents,serious,2025-10-07,united kingdom,unknown; recovering/resolving
+25889823,Treatment failure,serious,2025-10-07,eu,unknown
+25889979,Arrhythmia; Chest pain; Malaise; Palpitations; Asthenia; Electrocardiogram QT prolonged; Long QT syndrome; Syncope; Presyncope,serious,2025-10-07,eu,recovering/resolving; unknown; unknown; unknown; unknown; recovering/resolving; recovering/resolving; unknown; unknown
+25890142,Renal haemorrhage; Rectal haemorrhage; Epistaxis; Medication error,serious,2025-10-07,united kingdom,recovering/resolving; recovering/resolving; recovering/resolving; unknown
+25893210,Atrioventricular block,serious,2025-10-08,eu,unknown
+25893794,Nausea; Atrial fibrillation; Pain; Medication error,serious,2025-10-08,united kingdom,not recovered/not resolved/ongoing; recovering/resolving; not recovered/not resolved/ongoing; unknown
+25895271,Pneumonitis,serious,2025-10-08,eu,recovered/resolved
+25895575,Electrocardiogram QT prolonged; Hypomagnesaemia; Hypocalcaemia; Hypoparathyroidism; Vomiting; Vertigo,serious,2025-10-08,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25899124,Therapeutic product effect incomplete,serious,2025-10-09,eu,unknown
+25899198,Hallucination; Dopamine supersensitivity psychosis; Intestinal obstruction; Infusion site infection; Cognitive disorder; Paradoxical drug reaction; Neurogenic bowel; Aggression; Disorientation; On and off phenomenon; Parkinsonism; Anxiety; Restlessness; Tremor; Executive dysfunction; Mental disorder; Constipation,serious,2025-10-09,eu,recovered/resolved; unknown; unknown; unknown; unknown; unknown; unknown; recovered/resolved; unknown; unknown; recovered/resolved; recovered/resolved; unknown; recovered/resolved; unknown; unknown; unknown
+25899203,Rhabdomyolysis; Hepatic cytolysis; Drug interaction,serious,2025-10-09,eu,recovering/resolving; recovering/resolving; recovered/resolved
+25900475,Mood altered; Depressed mood,serious,2025-10-09,united kingdom,recovered/resolved; recovered/resolved
+25903938,Blood glucose decreased; Dizziness; Dyspepsia; Abdominal pain,serious,2025-10-10,united kingdom,not recovered/not resolved/ongoing; unknown; unknown; unknown
+25904938,Febrile bone marrow aplasia,serious,2025-10-10,eu,fatal
+25905431,Toxicity to various agents; Bradycardia; Atrioventricular block second degree,serious,2025-10-10,eu,recovered/resolved; recovered/resolved; recovered/resolved
+25905773,Acute kidney injury; Hypovolaemic shock,serious,2025-10-10,eu,fatal; fatal
+25905855,Cerebellar haemorrhage,serious,2025-10-10,eu,fatal
+25912915,Plantar fasciitis,serious,2025-10-13,united kingdom,recovered/resolved
+25913053,Dyspnoea,serious,2025-10-13,eu,unknown
+25916674,Gastrooesophageal reflux disease,serious,2025-10-14,united kingdom,not recovered/not resolved/ongoing
+25917511,Immune-mediated encephalitis; Antiphospholipid syndrome; Immune thrombocytopenia,serious,2025-10-14,united kingdom,fatal; unknown; unknown
+25917764,Anaemia; Drug interaction,serious,2025-10-14,eu,recovered/resolved; recovered/resolved
+25918547,Cutaneous vasculitis,serious,2025-10-14,eu,recovering/resolving
+25918660,Cholestasis,serious,2025-10-14,eu,recovering/resolving
+25922795,Neuropathy peripheral,serious,2025-10-15,eu,not recovered/not resolved/ongoing
+25922962,Cholestasis,serious,2025-10-15,eu,recovering/resolving
+25923080,Dizziness; Vitamin B12 deficiency; Diabetes mellitus inadequate control; Acute kidney injury,serious,2025-10-15,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25923212,Drug abuse; Presyncope,serious,2025-10-15,eu,unknown; unknown
+25923213,Hyponatraemia,serious,2025-10-15,eu,recovering/resolving
+25923395,Acute kidney injury; Hypokalaemia,serious,2025-10-15,eu,recovering/resolving; recovering/resolving
+25924279,Renal failure,serious,2025-10-15,eu,recovering/resolving
+25927859,Toxic encephalopathy; Generalised tonic-clonic seizure; Myoclonic epilepsy,serious,2025-10-16,eu,recovered/resolved; recovered/resolved; recovered/resolved
+25929827,Haematemesis; Haematochezia; Medication error,serious,2025-10-16,united kingdom,recovering/resolving; recovering/resolving; unknown
+25933055,Disease progression; Hyponatraemia,serious,2025-10-17,eu,fatal; recovered/resolved
+25933899,Nightmare,serious,2025-10-17,united kingdom,not recovered/not resolved/ongoing
+25934171,Subdural haematoma,serious,2025-10-17,eu,recovered/resolved
+25934202,Suicidal ideation,serious,2025-10-17,united kingdom,recovered/resolved
+25934251,Pancreatitis chronic,serious,2025-10-17,eu,recovered/resolved
+25934532,Atrioventricular block complete,serious,2025-10-17,united kingdom,unknown
+25937530,Liver function test increased; Hepatic enzyme increased; Gamma-glutamyltransferase increased; Aspartate aminotransferase increased; Alanine aminotransferase increased; Blood alkaline phosphatase increased,serious,2025-10-18,eu,recovered/resolved; recovered/resolved; unknown; unknown; unknown; unknown
+25937620,Cognitive disorder; Tremor,serious,2025-10-18,united kingdom,recovered/resolved; recovered/resolved
+25937648,Cardiac arrest; Electrocardiogram ST segment abnormal; Myositis; Myopathy; Acute myocardial infarction; Rheumatic disorder; Myalgia; Fatigue; Dysphagia; Rhabdomyolysis; Acute coronary syndrome; Psoriatic arthropathy; Asthenia; Depression; Drug intolerance; Blood creatine phosphokinase increased; Hypoaesthesia; Paraesthesia; Arthralgia; Pustular psoriasis; Stenosis; Arterial occlusive disease; Chest pain; Angioplasty; Dyspnoea exertional; Skin lesion; Claustrophobia; Pruritus; Pain; Psoriasis; Back pain; Hyperuricaemia,serious,2025-10-18,eu,unknown; unknown; unknown; unknown; unknown; unknown; not recovered/not resolved/ongoing; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown
+25937867,General physical health deterioration; Dyspnoea; Swelling; Drug ineffective; Treatment failure; Laboratory test abnormal; Clostridium difficile infection; Pain; Inflammatory marker increased; Oedema; Condition aggravated; Serratia infection; Clostridium difficile colitis; Anaemia; Hypervolaemia; Nephrotic syndrome; Oedema peripheral; Pleural effusion; Respiratory failure,serious,2025-10-18,eu,unknown; recovering/resolving; recovering/resolving; recovered/resolved; unknown; unknown; recovered/resolved; unknown; recovering/resolving; unknown; unknown; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving
+25942521,International normalised ratio increased; Toxicity to various agents,serious,2025-10-21,eu,unknown; unknown
+25943997,Brain fog; Morose,serious,2025-10-21,united kingdom,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25944056,Swollen tongue,serious,2025-10-21,united kingdom,recovering/resolving
+25946799,Rhabdomyolysis; Hypokalaemia; Fall; Device programming error,serious,2025-10-22,united states,recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving
+25952436,Pancreatitis acute,serious,2025-10-23,eu,recovered/resolved
+25954580,Nightmare; Condition aggravated,serious,2025-10-24,eu,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25955018,Aortic dilatation; Bronchitis; Cardiac septal hypertrophy; Dilatation atrial; Mitral valve incompetence; Hyperhidrosis,serious,2025-10-24,canada,unknown; unknown; unknown; unknown; unknown; unknown
+25955228,Abdominal discomfort,serious,2025-10-24,united kingdom,unknown
+25955235,Dizziness; Haematochezia,serious,2025-10-24,canada,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25955465,Swollen tongue,serious,2025-10-24,united kingdom,recovered/resolved
+25955466,Bone metabolism disorder; Myocardial injury; Blood creatinine decreased; Blood phosphorus decreased; Blood lactate dehydrogenase increased; Accidental exposure to product by child; Accidental overdose; Cardiotoxicity; Overdose; Accidental exposure to product,serious,2025-10-24,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown; unknown; unknown
+25955530,Haematuria,serious,2025-10-24,eu,unknown
+25955552,Aphasia; Muscular weakness; Balance disorder,serious,2025-10-24,united kingdom,recovered/resolved; recovered/resolved; recovered/resolved
+25956016,Thrombocytopenia; Sepsis; Pyrexia,serious,2025-10-24,united kingdom,not recovered/not resolved/ongoing; unknown; unknown
+25956595,Wheezing,serious,2025-10-24,united kingdom,recovering/resolving
+25960740,Trisomy 21; Foetal growth restriction; Premature baby; Maternal exposure during pregnancy,serious,2025-10-27,eu,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; recovered/resolved
+25960741,Acute respiratory distress syndrome,serious,2025-10-27,eu,recovered/resolved
+25966305,Asthma; Infective exacerbation of asthma; Dyspnoea exertional; Infection,serious,2025-10-28,eu,recovered/resolved; recovered/resolved; unknown; unknown
+25966344,Device related thrombosis; Dyspepsia; Rash,serious,2025-10-28,eu,unknown; recovered/resolved; recovered/resolved
+25967352,Asthenia; Blood pressure increased; Dysarthria; Neoplasm malignant; Head and neck cancer metastatic; Tooth extraction; Feeding disorder; Heart rate increased; Hypersomnia; Respiratory rate increased; Expired product administered,serious,2025-10-28,canada,fatal; fatal; fatal; fatal; fatal; fatal; fatal; fatal; fatal; fatal; fatal
+25967612,Frequent bowel movements; Abdominal tenderness; Dizziness; Crohn^s disease,serious,2025-10-28,canada,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25968033,Syncope,serious,2025-10-28,eu,recovered/resolved
+25968069,Balance disorder; Fatigue; Decreased appetite; Aphonia; Dyspnoea; Thirst; Ketoacidosis,serious,2025-10-28,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25968179,Colitis microscopic,serious,2025-10-28,eu,recovered/resolved
+25968362,Subdural haematoma; Fall,serious,2025-10-28,eu,fatal; fatal
+25968486,Acute kidney injury; Drug interaction,serious,2025-10-28,eu,fatal; fatal
+25968545,Eosinophil count increased; Immunoglobulins increased; Petechiae; Rash maculo-papular,serious,2025-10-28,canada,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25969138,Malaise,serious,2025-10-28,united kingdom,recovering/resolving
+25972607,Respiratory failure; Interstitial lung disease,serious,2025-10-29,eu,fatal; not recovered/not resolved/ongoing
+25973353,Renal tubular necrosis; Acute kidney injury,serious,2025-10-29,eu,recovered/resolved; recovered/resolved
+25973398,Anaphylactic shock; Shock,serious,2025-10-29,eu,recovered/resolved; recovered/resolved
+25974465,Dyspnoea; Tubulointerstitial nephritis; Toxicity to various agents; Nephritis; Metabolic acidosis; Hypoglycaemia; Lethargy; Hyperlactacidaemia; Acute kidney injury; Clostridium difficile colitis; Disorientation; Blood creatinine increased; Enterococcal sepsis; Mitochondrial toxicity; Escherichia urinary tract infection,serious,2025-10-29,eu,unknown; recovered/resolved; recovered/resolved; unknown; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; unknown; unknown; recovered/resolved; unknown; unknown; unknown
+25978327,Renal failure; Hypotension,serious,2025-10-30,eu,fatal; recovered/resolved
+25978488,Erythema; Dyspnoea; Dysphagia; Pruritus,serious,2025-10-30,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25979265,Myocardial injury; Heart rate decreased; Bone metabolism disorder; Accidental overdose,serious,2025-10-30,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25979408,Loss of consciousness; Malaise; Hyperhidrosis; Urge incontinence,serious,2025-10-30,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25979414,Death; Acute myocardial infarction; Breast cancer; Malignant neoplasm progression; Cardiogenic shock; Atrioventricular block complete,serious,2025-10-30,eu,fatal; recovered/resolved; unknown; unknown; unknown; unknown
+25982005,Pneumonia; Bronchopulmonary aspergillosis; Interstitial lung disease,serious,2025-10-31,eu,recovering/resolving; recovering/resolving; not recovered/not resolved/ongoing
+25982363,Subacute cutaneous lupus erythematosus,serious,2025-10-31,eu,not recovered/not resolved/ongoing
+25985644,Anaphylactic reaction; Cataract; Colitis ulcerative; Intervertebral disc protrusion; Multiple allergies; Drug ineffective; Off label use,serious,2025-11-01,canada,recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving
+25985696,Tachycardia,serious,2025-11-01,united kingdom,unknown
+25986361,Kidney infection; Lactic acidosis,serious,2025-11-01,united kingdom,unknown; unknown
+25986750,Off label use,serious,2025-11-01,UA,unknown
+25988676,Dermatitis acneiform; Neutropenia,serious,2025-11-03,eu,recovered/resolved; recovered/resolved
+25988690,Fournier^s gangrene,serious,2025-11-03,united kingdom,recovered/resolved
+25994857,Activated partial thromboplastin time prolonged; Drug interaction; Treatment delayed,serious,2025-11-04,canada,unknown; unknown; unknown
+25994875,Abdominal discomfort; Alcohol poisoning; Adverse drug reaction; Arthritis; Bronchiectasis; Burns second degree; Catarrh; Cardiac murmur; COVID-19; Cerebrovascular accident; Colitis ulcerative; Condition aggravated; Confusional state; Deep vein thrombosis; Depression; Dysgeusia; Eczema; Fatigue; Frequent bowel movements; Gingival pain; Haematochezia; Headache; Hypopnoea; Impaired quality of life; Impaired work ability; Loss of personal independence in daily activities; Migraine; Nightmare; Pain; Pain in extremity; Parosmia; Palpitations; Product use in unapproved indication; Pulmonary embolism; Pyrexia; Rash; Rectal haemorrhage; Rhinitis; Somnolence; Steroid dependence; Stress; Swollen tongue; Systemic lupus erythematosus; Tinnitus; Tubulointerstitial nephritis; Vertigo; Weight decreased; Accidental overdose; Drug ineffective; Off label use; Inappropriate schedule of product administration; Intentional product use issue; Medication error,serious,2025-11-04,canada,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25995167,Blood potassium increased; Blood electrolytes increased; Cardiovascular function test abnormal; Cerebrovascular accident; Drug effect less than expected; Fatigue,serious,2025-11-04,canada,unknown; unknown; unknown; unknown; unknown; unknown
+25995338,Muscle rupture,serious,2025-11-04,united kingdom,not recovered/not resolved/ongoing
+25995402,Blood pressure diastolic decreased; Blood pressure fluctuation; Blood pressure systolic decreased; Constipation; Dizziness; Dyspepsia; Dyspnoea; Feeling abnormal; Food refusal; Haemorrhage; Heart rate decreased; Hypotension; Illness; Joint swelling; Limb injury; Malaise; Nausea; Oxygen saturation abnormal; Peripheral swelling; Pollakiuria; Productive cough; Vomiting; Weight decreased,serious,2025-11-04,canada,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+25997993,Chronic kidney disease,serious,2025-11-05,eu,recovered/resolved with sequelae
+25998241,Angiodysplasia; Gastrointestinal haemorrhage,serious,2025-11-05,canada,fatal; fatal
+25998516,Upper gastrointestinal haemorrhage; Gastric haemorrhage,serious,2025-11-05,canada,fatal; unknown
+25999126,Eczema; Haemorrhage; Nephrolithiasis; Psoriasis; Weight increased; Off label use,serious,2025-11-05,canada,unknown; unknown; unknown; unknown; unknown; unknown
+25999164,Hypothyroidism,serious,2025-11-05,eu,recovering/resolving
+25999218,Anxiety; Arthritis; Circadian rhythm sleep disorder; Drug hypersensitivity; Dry throat; Fatigue; Flushing; Headache; Feeling cold; Joint swelling; Pruritus; Somnolence; Symptom recurrence; Urticaria; Product use issue; Inappropriate schedule of product administration; Off label use; Therapeutic response delayed; Wrong technique in product usage process,serious,2025-11-05,canada,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+25999687,Hypokalaemia; Acute kidney injury; Clostridium difficile colitis,serious,2025-11-05,canada,recovered/resolved; recovered/resolved; recovered/resolved
+25999849,Clostridium difficile colitis; Sepsis,serious,2025-11-05,canada,recovering/resolving; recovering/resolving
+25999864,Clostridium difficile colitis; Sepsis,serious,2025-11-05,canada,recovered/resolved; recovered/resolved
+26002837,Clostridium difficile infection; Clostridium test positive,serious,2025-11-06,canada,unknown; unknown
+26003429,Medication error; Pain,serious,2025-11-06,united kingdom,unknown; recovering/resolving
+26003435,Pneumonia aspiration,serious,2025-11-06,eu,recovering/resolving
+26006197,Vomiting; Abdominal pain; Adverse event; Alanine aminotransferase increased; Alopecia; Arthralgia; Arthritis; Arthropathy; Aspartate aminotransferase increased; Basal cell carcinoma; Blood parathyroid hormone decreased; Breath sounds abnormal; C-reactive protein increased; Condition aggravated; Deafness; Drug eruption; Drug hypersensitivity; Erythema; Fatigue; Granuloma skin; Headache; Hepatic enzyme increased; Hepatitis; Hypercalcaemia; Hypersensitivity; Hypertension; Inflammation; Infusion related reaction; Insomnia; Joint swelling; Musculoskeletal stiffness; Nausea; Pain; Panniculitis; Peripheral swelling; Pneumonia; Pruritus; Pulmonary fibrosis; Rash; Rash pruritic; Red blood cell sedimentation rate increased; Rheumatoid arthritis; Rheumatoid nodule; Skin necrosis; Skin ulcer; Ulcer; Synovitis; Loss of personal independence in daily activities; Drug intolerance; Drug tolerance decreased; Therapeutic product effect decreased; Product use issue; Prescribed underdose; Therapeutic product effect incomplete; Therapeutic response decreased; Treatment failure; Product use in unapproved indication; Contraindicated product administered; Drug ineffective; Off label use,serious,2025-11-06,canada,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+26006245,Malaise; Loss of consciousness; Hypotension; Somnolence; Bradycardia; Hyperkalaemia; Accidental poisoning; Wrong patient,serious,2025-11-06,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+26013967,Pancreatitis acute,serious,2025-11-08,eu,recovering/resolving
+26013968,Arrhythmia; Bradycardia,serious,2025-11-08,eu,recovering/resolving; recovering/resolving
+26016360,Blood pressure inadequately controlled; Headache; Concomitant disease aggravated; Migraine; Product substitution issue,serious,2025-11-10,canada,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+26017794,International normalised ratio increased,serious,2025-11-10,eu,recovering/resolving
+26019451,Maternal exposure during pregnancy; Abortion spontaneous,serious,2025-11-10,eu,recovered/resolved; recovered/resolved
+26024642,Thyrotoxic crisis; Hyperthyroidism; Cardiac dysfunction; Drug ineffective,serious,2025-11-11,eu,recovered/resolved; recovered/resolved; recovering/resolving; unknown
+26029134,Myalgia; Muscular weakness,serious,2025-11-12,united kingdom,recovered/resolved; recovered/resolved
+26029811,Pseudocellulitis; Erysipelas; Cardiac failure; Oedema; Pyrexia; Cellulitis; Oedema peripheral; Erythema; Pain; Drug interaction; C-reactive protein increased; Tissue infiltration; Skin fibrosis,serious,2025-11-12,eu,recovered/resolved; unknown; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+26030772,Eczema,serious,2025-11-12,united kingdom,recovered/resolved
+26030778,Glaucoma; Tachycardia; Hypertension; Fall; Skin laceration; Blood pressure increased; Weight decreased; Skin discolouration; Pain in extremity; Skin fragility; Oedema peripheral; Condition aggravated; Contusion; Erythema; Malaise; Peripheral swelling; Therapy interrupted,serious,2025-11-12,united kingdom,unknown; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; unknown; recovering/resolving; unknown; unknown; unknown; unknown; unknown; unknown; unknown; recovering/resolving; recovering/resolving; recovering/resolving; unknown; unknown
+26031817,Jaundice; Hepatitis,serious,2025-11-12,united kingdom,recovered/resolved; recovering/resolving
+26032679,Hypotension; Loss of consciousness; Circulatory collapse; Medication error,serious,2025-11-12,united kingdom,recovered/resolved; recovered/resolved; recovered/resolved; unknown
+26032731,Atrial fibrillation; Febrile neutropenia; Pancreatic atrophy; Renal failure; Large intestine infection; Tachycardia; Escherichia urinary tract infection; Urinary tract infection bacterial; Weight decreased,serious,2025-11-12,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; not recovered/not resolved/ongoing
+26032735,Hyponatraemia,serious,2025-11-12,eu,recovering/resolving
+26034227,Chest pain; Tachycardia; Off label use,serious,2025-11-12,eu,recovered/resolved; recovered/resolved; recovered/resolved
+26034345,Atrioventricular block complete,serious,2025-11-12,eu,recovered/resolved
+26038706,Loss of consciousness; Toxicity to various agents; Hallucination; Urinary tract infection; Loss of personal independence in daily activities; Disorientation,serious,2025-11-13,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; not recovered/not resolved/ongoing; recovered/resolved
+26039356,Cholestasis; Hepatic cytolysis; Accidental overdose; Wrong schedule,serious,2025-11-13,eu,not recovered/not resolved/ongoing; recovering/resolving; recovered/resolved; recovered/resolved
+26044504,Thrombocytopenia,serious,2025-11-14,united kingdom,fatal
+26048949,Arthralgia; Joint swelling; Myalgia,serious,2025-11-15,united kingdom,unknown; recovered/resolved; recovered/resolved
+26048967,Cardiac failure; Chronic obstructive pulmonary disease; Atrial fibrillation; Oedema peripheral; Visual acuity reduced,serious,2025-11-15,eu,unknown; unknown; unknown; unknown; unknown
+26058398,Renal impairment; Fatigue; Constipation; Cough; Diarrhoea; Dry mouth; Influenza like illness; Nightmare; Hypoaesthesia; Rhinorrhoea; Myalgia; Arthralgia; Sleep disorder; Peripheral swelling; Visual impairment; Asthenia,serious,2025-11-18,eu,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+26059255,Pemphigoid,serious,2025-11-18,eu,recovering/resolving
+26061711,Pneumocystis jirovecii pneumonia; Secondary immunodeficiency,serious,2025-11-18,eu,fatal; fatal
+26061723,Anxiety; Depression; Polyuria,serious,2025-11-18,canada,recovered/resolved; recovered/resolved; recovered/resolved
+26068196,Drug hypersensitivity; Contraindicated product prescribed; Product prescribing issue; Seizure; Epistaxis; Aggression; Headache; Allergic reaction to excipient,serious,2025-11-20,united kingdom,not recovered/not resolved/ongoing; unknown; unknown; unknown; unknown; unknown; unknown; unknown
+26068890,Cerebellar syndrome,serious,2025-11-20,eu,recovered/resolved
+26068904,Vomiting; Abdominal distension; Arthralgia; Calcium deficiency; Cognitive disorder; Constipation; Decreased appetite; Depressed mood; Dizziness; Dry mouth; Eye pruritus; Fall; Fatigue; Gait disturbance; General physical health deterioration; Head injury; Hypotension; Insomnia; Lacrimation decreased; Loss of personal independence in daily activities; Nausea; Parkinson^s disease; Psychiatric symptom; Vitamin B12 deficiency,serious,2025-11-20,canada,unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown
+26068967,Blood cholesterol increased; Blood pressure increased; Chordae tendinae rupture; Diarrhoea; Hypotension; Mitral valve incompetence,serious,2025-11-20,canada,recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving
+26069696,Hypokalaemia,serious,2025-11-20,eu,recovering/resolving
+26073225,Paranoia; Emotional distress; Delusion; Aggression,serious,2025-11-21,united kingdom,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+26073757,Atrial flutter; Hallucination; Memory impairment; Depression; Anal incontinence; Blood triglycerides increased,serious,2025-11-21,united kingdom,unknown; recovering/resolving; recovering/resolving; recovering/resolving; unknown; unknown
+26073988,Cholestasis,serious,2025-11-21,eu,recovering/resolving
+26078483,Abdominal discomfort; Asthenia; Cholecystitis; Dizziness; Dyspnoea; Laryngitis,serious,2025-11-23,canada,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+26086713,Philadelphia chromosome positive; Aspartate aminotransferase increased; Hypertriglyceridaemia; Headache; Abdominal pain upper; Blood creatine phosphokinase increased; Alanine aminotransferase increased; Drug ineffective,serious,2025-11-25,eu,recovered/resolved; recovered/resolved; not recovered/not resolved/ongoing; recovered/resolved; recovered/resolved; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; recovered/resolved
+26086717,Abdominal pain; Abdominal wall haematoma; Haemoglobin decreased; Retroperitoneal haemorrhage,serious,2025-11-25,canada,recovering/resolving; recovering/resolving; recovering/resolving; recovering/resolving
+26086924,Gastric ulcer; Upper gastrointestinal haemorrhage; Transfusion,serious,2025-11-25,canada,recovered/resolved; recovered/resolved; recovered/resolved
+26090652,Bradycardia; Wrong product administered; Product prescribing error,serious,2025-11-26,eu,unknown; unknown; unknown
+26090986,Ectopic pregnancy,serious,2025-11-26,unknown,unknown
+26091135,Acute kidney injury; Hypotension,serious,2025-11-26,eu,recovered/resolved; recovered/resolved
+26091142,Fall; Orthostatic hypotension,serious,2025-11-26,eu,recovering/resolving; recovering/resolving
+26091803,Hyperkalaemia; Off label use,serious,2025-11-26,eu,unknown; unknown
+26091944,Pancytopenia; Mucosal inflammation; Skin exfoliation; Alopecia; Medication error,serious,2025-11-26,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+26095046,Pneumonia; Pleuritic pain; Bronchitis,serious,2025-11-27,eu,recovered/resolved; recovered/resolved; recovered/resolved
+26095769,Oral mucosal blistering; Burning sensation; Swelling,serious,2025-11-27,united kingdom,recovered/resolved; recovered/resolved; recovered/resolved
+26096759,Embolism,serious,2025-11-27,eu,recovered/resolved
+26097095,Neuropathy peripheral; Cellulitis,serious,2025-11-27,eu,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+26099986,Therapy non-responder,serious,2025-11-28,eu,unknown
+26100980,Muscle fatigue,serious,2025-11-28,united kingdom,recovering/resolving
+26103693,Fistula; Osteonecrosis of jaw,serious,2025-11-29,unknown,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing
+26105609,Eosinophilia,serious,2025-12-01,eu,recovering/resolving
+26105664,Drug interaction; International normalised ratio increased; Anaemia,serious,2025-12-01,eu,recovered/resolved; recovered/resolved; recovered/resolved
+26106064,International normalised ratio fluctuation; Drug interaction,serious,2025-12-01,eu,unknown; unknown
+26115443,Aggression,serious,2025-12-03,united kingdom,not recovered/not resolved/ongoing
+26115569,Swelling face; Swollen tongue,serious,2025-12-03,united kingdom,recovered/resolved; recovered/resolved
+26115696,Gastrointestinal haemorrhage; Anaemia,serious,2025-12-03,eu,recovering/resolving; recovering/resolving
+26115793,Delirium; Hallucination; visual; Abdominal pain upper; Confusional state; Fall; Somnolence,serious,2025-12-03,canada,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; unknown
+26116128,Pneumonia; Aortic thrombosis; Supraventricular tachycardia,serious,2025-12-03,eu,unknown; recovering/resolving; unknown
+26116333,Cerebrovascular accident; Confusional state; Headache; Seizure,serious,2025-12-03,unknown,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+26119618,Shock haemorrhagic,serious,2025-12-04,eu,recovered/resolved
+26119634,Cardiac failure,serious,2025-12-04,eu,unknown
+26119660,Atypical femur fracture; Colitis; Diarrhoea,serious,2025-12-04,unknown,unknown; unknown; unknown
+26119674,Rhabdomyolysis; Urinary retention; Poisoning deliberate; Miosis,serious,2025-12-04,eu,recovering/resolving; recovered/resolved with sequelae; recovered/resolved; recovered/resolved
+26120650,Arrhythmia,serious,2025-12-04,eu,recovering/resolving
+26120681,BRASH syndrome,serious,2025-12-04,united kingdom,recovering/resolving
+26124757,Suicide attempt; Intentional overdose; No adverse event,serious,2025-12-05,unknown,unknown; unknown; unknown
+26125807,Mania,serious,2025-12-05,eu,recovered/resolved
+26128203,Arthralgia; Medication error,serious,2025-12-07,united kingdom,not recovered/not resolved/ongoing; unknown
+26128233,Febrile neutropenia; Colitis; Neutrophil count abnormal,serious,2025-12-07,canada,recovered/resolved; recovered/resolved; recovered/resolved
+26129227,Joint swelling,serious,2025-12-08,united kingdom,recovered/resolved
+26129228,Dizziness; Coordination abnormal; Hypoaesthesia; Asthenia; Palpitations; Medication error,serious,2025-12-08,unknown,not recovered/not resolved/ongoing; recovering/resolving; recovered/resolved; recovering/resolving; not recovered/not resolved/ongoing; unknown
+26129452,Hypokalaemia; Hypomagnesaemia; Hypocalcaemia; Muscle spasms,serious,2025-12-08,united kingdom,recovering/resolving; recovered/resolved; recovered/resolved; unknown
+26133873,Priapism,serious,2025-12-09,united kingdom,unknown
+26134287,Pruritus; Throat tightness; Urticaria,serious,2025-12-09,eu,recovered/resolved; recovered/resolved; recovered/resolved
+26134289,Pneumothorax; Depersonalisation/derealisation disorder; Asthma; Depression,serious,2025-12-09,eu,unknown; unknown; not recovered/not resolved/ongoing; recovered/resolved
+26134485,Ischaemic stroke,serious,2025-12-09,eu,recovered/resolved
+26134590,Hyponatraemia,serious,2025-12-09,eu,recovering/resolving
+26134776,Drug-induced liver injury; Accidental overdose,serious,2025-12-09,eu,recovered/resolved; recovered/resolved
+26135051,Toxicity to various agents,serious,2025-12-09,united kingdom,recovering/resolving
+26138560,Carotid arteriosclerosis; Lipoprotein (a) increased; Arteriosclerosis; Coronary artery disease; Peripheral arterial occlusive disease,serious,2025-12-10,eu,unknown; unknown; unknown; unknown; unknown
+26138789,Intentional self-injury; Drug abuse,serious,2025-12-10,eu,unknown; unknown
+26138825,Fall,serious,2025-12-10,united kingdom,recovered/resolved
+26139427,Bradycardia; Condition aggravated,serious,2025-12-10,united states,unknown; unknown
+26143609,Acute kidney injury; Bradycardia,serious,2025-12-11,eu,recovering/resolving; recovered/resolved
+26144428,Dyspnoea; Pruritus; Erythema,serious,2025-12-11,eu,recovered/resolved; recovered/resolved; recovered/resolved
+26144528,Hallucination; visual; Delirium; Psychomotor hyperactivity,serious,2025-12-11,eu,recovered/resolved; recovered/resolved; recovered/resolved; unknown
+26148598,Liver disorder,serious,2025-12-12,eu,recovered/resolved
+26148703,Diabetic ketoacidosis; Type 1 diabetes mellitus; Pancreatic failure,serious,2025-12-12,eu,unknown; unknown; unknown
+26148939,Idiopathic pulmonary fibrosis; Liver function test abnormal; Diarrhoea; Weight decreased; Photosensitivity reaction,serious,2025-12-12,eu,unknown; unknown; unknown; unknown; unknown
+26149269,Poisoning deliberate; Sopor; Bradycardia; Vomiting; Toxicity to various agents,serious,2025-12-12,eu,recovering/resolving; recovering/resolving; recovering/resolving; recovered/resolved; recovering/resolving
+26152300,Hypokalaemia,serious,2025-12-14,united kingdom,not recovered/not resolved/ongoing
+26152417,Arthralgia; Joint swelling; Myalgia,serious,2025-12-14,united kingdom,unknown; recovered/resolved; recovered/resolved
+26153118,Death,serious,2025-12-14,united kingdom,fatal
+26153496,Freezing phenomenon; Movement disorder; Muscle rigidity,serious,2025-12-14,canada,recovered/resolved; recovered/resolved; recovered/resolved
+26154927,Epilepsy,serious,2025-12-15,eu,recovered/resolved
+26159073,Abnormal weight gain,serious,2025-12-16,united kingdom,not recovered/not resolved/ongoing
+26160330,Thrombocytopenia; Anaemia; Mucosal inflammation,serious,2025-12-16,eu,recovered/resolved; not recovered/not resolved/ongoing; recovered/resolved
+26160801,Cholestasis,serious,2025-12-16,eu,recovered/resolved
+26160824,Skin exfoliation; Pruritus,serious,2025-12-16,united kingdom,recovering/resolving; recovering/resolving
+26166592,Fall; Orthostatic hypotension; Chest injury; Musculoskeletal chest pain,serious,2025-12-17,eu,recovering/resolving; recovering/resolving; unknown; unknown
+26168076,Pneumonia,serious,2025-12-17,eu,fatal
+26168521,Retroperitoneal haematoma; Shock haemorrhagic,serious,2025-12-17,eu,recovering/resolving; recovered/resolved
+26168629,Interstitial lung disease,serious,2025-12-17,eu,recovered/resolved
+26168760,Jaundice cholestatic,serious,2025-12-17,eu,recovering/resolving
+26172584,Drug level decreased; False positive investigation result; Therapeutic product effect decreased; Drug interaction; Hypertension,serious,2025-12-18,china,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+26172911,Nightmare,serious,2025-12-18,united kingdom,not recovered/not resolved/ongoing
+26172919,Atrial fibrillation; Drug ineffective,serious,2025-12-18,united kingdom,unknown; unknown
+26173526,Erectile dysfunction,serious,2025-12-18,unknown,recovered/resolved
+26174489,Pericardial haemorrhage; Drug interaction,serious,2025-12-18,eu,recovered/resolved; recovered/resolved
+26178177,Confusional state; Hallucination; Somnolence,serious,2025-12-19,eu,recovered/resolved; recovered/resolved; not recovered/not resolved/ongoing
+26178704,Idiopathic interstitial pneumonia,serious,2025-12-19,eu,recovering/resolving
+26179438,Erythema; Palmar erythema,serious,2025-12-19,eu,unknown; unknown
+26179555,Acute kidney injury; Urinary tract infection; Dysstasia; General physical health deterioration,serious,2025-12-19,eu,not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; unknown; unknown
+26179782,Neuralgia,serious,2025-12-19,eu,recovered/resolved with sequelae
+26180072,Atrial fibrillation; Pneumothorax; Cardiac disorder; Dyspnoea exertional; Increased upper airway secretion; Dysphonia; Cough; Secretion discharge; Chest discomfort; Obstructive airways disorder; Fractional exhaled nitric oxide increased; Dyspnoea; Nasopharyngitis; Eosinophilia; Exostosis; Coronary artery disease; Plantar fasciitis; Obstructive sleep apnoea syndrome; Bronchospasm; Myoglobin blood increased; Sensation of foreign body; Muscle spasms; Brain natriuretic peptide increased; Wheezing,serious,2025-12-19,eu,recovered/resolved; not recovered/not resolved/ongoing; unknown; unknown; unknown; not recovered/not resolved/ongoing; not recovered/not resolved/ongoing; unknown; not recovered/not resolved/ongoing; unknown; recovered/resolved; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown
+26183187,Hypotension; Medication error,serious,2025-12-21,eu,recovered/resolved; recovered/resolved
+26183191,Muscle spasms,serious,2025-12-21,eu,recovering/resolving
+26183404,Acute kidney injury,serious,2025-12-21,eu,recovered/resolved with sequelae
+26193595,Acute kidney injury; Clostridium test positive; Colitis; Generalised oedema; Sepsis,serious,2025-12-24,canada,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+26196758,Arrhythmic storm; Rebound effect,serious,2025-12-24,eu,fatal; fatal
+26196949,Haemorrhage; Anaemia,serious,2025-12-24,eu,recovered/resolved; recovered/resolved
+26198785,Cardiac arrest,serious,2025-12-25,eu,fatal
+26198835,Blood pressure increased; Drug interaction; Malaise; Toxicity to various agents; Nasopharyngitis; Headache; Hyperhidrosis; Vomiting; Dizziness,serious,2025-12-25,eu,unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown; unknown
+26198856,Hyponatraemia; Inappropriate antidiuretic hormone secretion,serious,2025-12-25,eu,recovered/resolved; recovered/resolved
+26198861,Renal failure,serious,2025-12-25,eu,not recovered/not resolved/ongoing
+26199166,Hypokalaemia,serious,2025-12-25,eu,recovered/resolved
+26199224,Gastritis; Crohn^s disease; Syncope; Dizziness,serious,2025-12-25,united kingdom,unknown; unknown; unknown; unknown
+26201254,Atypical femur fracture,serious,2025-12-26,canada,recovered/resolved
+26201786,Periorbital swelling; Swelling face; Pruritus; Hypoaesthesia oral,serious,2025-12-26,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved
+26202851,Pancytopenia,serious,2025-12-26,eu,recovered/resolved
+26202882,Rectal haemorrhage; Medication error,serious,2025-12-26,united kingdom,recovering/resolving; unknown
+26203219,Shock haemorrhagic; Septic shock; Duodenal ulcer; Colitis; Acute kidney injury,serious,2025-12-26,eu,recovered/resolved; recovered/resolved; recovered/resolved; recovered/resolved; not recovered/not resolved/ongoing
+26203300,Blood test abnormal; Confusional state; Dizziness,serious,2025-12-26,canada,unknown; unknown; unknown

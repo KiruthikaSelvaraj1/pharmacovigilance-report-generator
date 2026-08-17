@@ -1,0 +1,6 @@
+pandas
+openpyxl
+requests
+
+# Only needed if you set GENAR_PROVIDER=anthropic instead of the default (gemini):
+# anthropic

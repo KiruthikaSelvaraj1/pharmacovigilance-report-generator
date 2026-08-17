@@ -1,0 +1,323 @@
+{
+  "case_volume": {
+    "total_cases": 1024,
+    "serious_cases": 1023,
+    "serious_pct": 99.9,
+    "non_serious_cases": 1,
+    "non_serious_pct": 0.1,
+    "reporting_period_start": "2024-12-27",
+    "reporting_period_end": "2025-12-26",
+    "raw_row_count": 1068
+  },
+  "demographics": {
+    "sex": {
+      "female": 503,
+      "male": 493,
+      "unknown": 28
+    },
+    "age_group": {
+      "75+": 409,
+      "65-74": 267,
+      "45-64": 204,
+      "Unknown": 83,
+      "18-44": 45,
+      "0-17": 16
+    },
+    "age_stats_known_only": {
+      "n_with_known_age": 941,
+      "n_missing_age": 83,
+      "median": 73.0,
+      "min": 1.0,
+      "max": 104.0
+    },
+    "country_occurcountry": {
+      "eu": 336,
+      "united kingdom": 278,
+      "france": 185,
+      "canada": 55,
+      "italy": 51,
+      "germany": 36,
+      "spain": 24,
+      "poland": 20,
+      "portugal": 8,
+      "unknown": 7,
+      "united states": 4,
+      "belgium": 3,
+      "IE": 3,
+      "HR": 2,
+      "UA": 2,
+      "sweden": 2,
+      "SA": 2,
+      "RO": 2,
+      "FI": 1,
+      "australia": 1,
+      "indonesia": 1,
+      "china": 1
+    }
+  },
+  "reaction_analysis": {
+    "total_reaction_mentions": 3648,
+    "unique_reaction_terms": 1122,
+    "top_reactions_overall": [
+      {
+        "reaction": "Acute kidney injury",
+        "count": 81
+      },
+      {
+        "reaction": "Drug ineffective",
+        "count": 60
+      },
+      {
+        "reaction": "Hypotension",
+        "count": 48
+      },
+      {
+        "reaction": "Drug interaction",
+        "count": 45
+      },
+      {
+        "reaction": "Dizziness",
+        "count": 40
+      },
+      {
+        "reaction": "Bradycardia",
+        "count": 39
+      },
+      {
+        "reaction": "Dyspnoea",
+        "count": 39
+      },
+      {
+        "reaction": "Fatigue",
+        "count": 35
+      },
+      {
+        "reaction": "Off label use",
+        "count": 34
+      },
+      {
+        "reaction": "Diarrhoea",
+        "count": 33
+      },
+      {
+        "reaction": "Fall",
+        "count": 32
+      },
+      {
+        "reaction": "Condition aggravated",
+        "count": 30
+      },
+      {
+        "reaction": "Asthenia",
+        "count": 28
+      },
+      {
+        "reaction": "Hypokalaemia",
+        "count": 27
+      },
+      {
+        "reaction": "Medication error",
+        "count": 27
+      }
+    ],
+    "top_reactions_serious_cases": [
+      {
+        "reaction": "Acute kidney injury",
+        "count": 81
+      },
+      {
+        "reaction": "Drug ineffective",
+        "count": 59
+      },
+      {
+        "reaction": "Hypotension",
+        "count": 48
+      },
+      {
+        "reaction": "Drug interaction",
+        "count": 45
+      },
+      {
+        "reaction": "Dizziness",
+        "count": 40
+      },
+      {
+        "reaction": "Bradycardia",
+        "count": 39
+      },
+      {
+        "reaction": "Dyspnoea",
+        "count": 39
+      },
+      {
+        "reaction": "Fatigue",
+        "count": 35
+      },
+      {
+        "reaction": "Off label use",
+        "count": 34
+      },
+      {
+        "reaction": "Diarrhoea",
+        "count": 33
+      },
+      {
+        "reaction": "Fall",
+        "count": 32
+      },
+      {
+        "reaction": "Condition aggravated",
+        "count": 30
+      },
+      {
+        "reaction": "Asthenia",
+        "count": 28
+      },
+      {
+        "reaction": "Hypokalaemia",
+        "count": 27
+      },
+      {
+        "reaction": "Medication error",
+        "count": 27
+      }
+    ],
+    "note": "Counts are reaction mentions (MedDRA Preferred Term), not unique cases \u2014 a case may report more than one reaction. No System Organ Class field is present in the source data; reactions are reported at Preferred Term level only, per PADER_Starter_Guide.md Appendix B."
+  },
+  "outcomes": {
+    "by_reaction_mention": {
+      "recovered/resolved": 1347,
+      "unknown": 1141,
+      "not recovered/not resolved/ongoing": 569,
+      "recovering/resolving": 420,
+      "fatal": 137,
+      "recovered/resolved with sequelae": 34
+    },
+    "total_reaction_mentions": 3648,
+    "fatal_reaction_mentions": 137
+  },
+  "serious_case_breakdown": {
+    "seriousnessdeath": 68,
+    "seriousnesslifethreatening": 105,
+    "seriousnesshospitalization": 482,
+    "seriousnessdisabling": 43,
+    "seriousnesscongenitalanomali": 7,
+    "seriousnessother": 906,
+    "total_cases": 1024,
+    "fulfillexpeditecriteria_yes": 1023,
+    "note": "Flags are independent yes/no criteria per case; a single case may meet more than one, so these do not sum to total serious cases."
+  },
+  "fifteen_day_alerts": {
+    "n_alert_cases": 1023,
+    "n_fatal": 68,
+    "n_non_fatal": 955,
+    "by_country": {
+      "eu": 336,
+      "united kingdom": 278,
+      "france": 185,
+      "canada": 55,
+      "italy": 51,
+      "germany": 36,
+      "spain": 24,
+      "poland": 20,
+      "portugal": 8,
+      "unknown": 7,
+      "united states": 3,
+      "belgium": 3,
+      "IE": 3,
+      "HR": 2,
+      "UA": 2,
+      "sweden": 2,
+      "SA": 2,
+      "RO": 2,
+      "FI": 1,
+      "australia": 1,
+      "indonesia": 1,
+      "china": 1
+    },
+    "by_reporter_qualification": {
+      "physician": 493,
+      "pharmacist": 254,
+      "other health professional": 161,
+      "consumer or non-health professional": 115
+    }
+  },
+  "trends_over_time": {
+    "monthly_case_counts": {
+      "2024-12": 21,
+      "2025-01": 75,
+      "2025-02": 94,
+      "2025-03": 83,
+      "2025-04": 78,
+      "2025-05": 80,
+      "2025-06": 84,
+      "2025-07": 109,
+      "2025-08": 64,
+      "2025-09": 76,
+      "2025-10": 102,
+      "2025-11": 75,
+      "2025-12": 83
+    },
+    "top3_reactions_monthly": {
+      "Acute kidney injury": {
+        "2024-12": 1,
+        "2025-01": 9,
+        "2025-02": 7,
+        "2025-03": 9,
+        "2025-04": 7,
+        "2025-05": 8,
+        "2025-06": 8,
+        "2025-07": 4,
+        "2025-08": 9,
+        "2025-09": 5,
+        "2025-10": 7,
+        "2025-11": 2,
+        "2025-12": 5
+      },
+      "Drug ineffective": {
+        "2024-12": 2,
+        "2025-01": 5,
+        "2025-02": 8,
+        "2025-03": 2,
+        "2025-04": 3,
+        "2025-05": 2,
+        "2025-06": 7,
+        "2025-07": 6,
+        "2025-08": 11,
+        "2025-09": 7,
+        "2025-10": 1,
+        "2025-11": 5,
+        "2025-12": 1
+      },
+      "Hypotension": {
+        "2025-01": 3,
+        "2025-02": 3,
+        "2025-03": 4,
+        "2025-04": 5,
+        "2025-05": 4,
+        "2025-06": 3,
+        "2025-07": 3,
+        "2025-08": 8,
+        "2025-09": 5,
+        "2025-10": 3,
+        "2025-11": 6,
+        "2025-12": 1
+      }
+    },
+    "first_half_period_cases": 431,
+    "second_half_period_cases": 593
+  },
+  "reporter_and_duplicate_info": {
+    "reporter_qualification": {
+      "physician": 493,
+      "pharmacist": 255,
+      "other health professional": 161,
+      "consumer or non-health professional": 115
+    },
+    "report_type": {
+      "spontaneous report": 1014,
+      "report from study": 10
+    },
+    "cases_flagged_as_duplicate": 204
+  }
+}
