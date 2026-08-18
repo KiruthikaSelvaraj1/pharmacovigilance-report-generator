@@ -1,0 +1,6 @@
+{
+  "model_used": "template fallback (no GEMINI_API_KEY set, provider=gemini)",
+  "generation_sources": [
+    "fallback_after_gemini_error"
+  ]
+}

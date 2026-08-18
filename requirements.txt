@@ -1,0 +1,9 @@
+pandas
+openpyxl
+requests
+
+# Only needed if you set GENAR_PROVIDER=anthropic instead of the default (gemini):
+# anthropic
+
+# For the review UI only (ui/review_app.py) — not needed for the core pipeline:
+# streamlit
